@@ -1,6 +1,7 @@
 # Evaluatie
 Hoe zijn de twee projectweken verlopen?
-[afbeelding van de rubric]()
+
+![screenshot van de rubric]()
 
 - Leerdoelen
 - Dingen geleerd
