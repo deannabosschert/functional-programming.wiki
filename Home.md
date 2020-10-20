@@ -6,8 +6,7 @@ Mijn concept voor dit project beschreven en uitgewerkt.
 
 ## Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
-* [Week 1- procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-1)
-* [Week 2 -procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-2)
+* [Week 1+2 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## Documentatie, Notes && Exercises
 * [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
