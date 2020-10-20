@@ -1,44 +1,19 @@
 Lijstje van wat ik heb gedaan qua data cleaning.
 Gooi ik wss nog onder een ander/eigen kopje zodra er genoeg in staat.
 
-Algemeen
+# Algemeen
 
-
-
-
-
-‌
-ID
-
-
-
-
-
+## ID
 ‌
 Ik heb een nieuwe kolom met een ID bij elke rij toegevoegd ('Persoon'), van 1-93.
 
-
-
-
-
-‌
-Duplicate Entries
-
-
-
-
-
+## Duplicate Entries
 ‌
 Er zat een duplicate entry op line 68; deze heb ik uit de dataset gehaald.
-
-
 ‌
 Ik heb de kolom 'hoogste bedrag ooit uitgegeven' gesorteerd A-Z om te kijken of er nog meer duplicates in zouden zitten, maar dit was gelukkig niet het geval.
 
-‌
 Daarnaast zijn de entries 11, 58 en 63 OOK hetzelfde, geen idee wie de dataset drie keer in heeft zitten vullen maar ik heb er in ieder geval twee van verwijderd.
-
-
 ‌
 # Data cleaning per kolom
 
