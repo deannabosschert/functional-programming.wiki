@@ -12,7 +12,7 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Functional Programming <-> Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
 * [Data opschonen](https://github.com/deannabosschert/functional-programming/wiki/Data-opschonen)
 
-🖊️ 💪  Notes && Exercises
+## 🖊️ 💪  Notes && Exercises
 * [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege)
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
 * [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
