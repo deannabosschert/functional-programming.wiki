@@ -8,8 +8,9 @@
 
 ## &#9881;&#128221; Documentatie, Notes && Exercises
 * [D3.js](https://github.com/deannabosschert/functional-programming-2021/wiki/D3.js)
-* [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming-2021/wiki/Cleverfranke---Bert-Spaan-gastcollege)
 * [Functional Programming Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
+
+## 🖊️ 💪  Notes && Exercises
 * [SVG exercise](https://github.com/deannabosschert/functional-programming-2021/tree/master/svg_exercise)
 * [Data opschonen](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
 
