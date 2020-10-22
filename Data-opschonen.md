@@ -1,5 +1,5 @@
 Lijstje van wat ik heb gedaan qua data cleaning.
-Gooi ik wss nog onder een ander/eigen kopje zodra er genoeg in staat.
+Code snippets incoming.
 
 # Algemeen
 
@@ -16,8 +16,6 @@ Ik heb de kolom 'hoogste bedrag ooit uitgegeven' gesorteerd A-Z om te kijken of 
 Daarnaast zijn de entries 11, 58 en 63 OOK hetzelfde, geen idee wie de dataset drie keer in heeft zitten vullen maar ik heb er in ieder geval twee van verwijderd.
 ‌
 # Data cleaning per kolom
-
-‌
 ## HEX code van de ogen
 ‌
 Om de data te cleanen heb ik de volgende aanpassingen gedaan:
@@ -30,11 +28,9 @@ Om de data te cleanen heb ik de volgende aanpassingen gedaan:
 Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit dus heb ik daar geen aanpassingen aan gedaan.
 ‌
 ## Slaapkamer
-‌
 Hier heb ik de punten (.) vervangen door komma's (,).
 ‌
 ## Schoenmaat
-‌
 Ook hier heb ik de punten (.) vervangen door komma's (,)
 ‌
 ## Politieke voorkeur
@@ -45,7 +41,6 @@ Ook hier heb ik de punten (.) vervangen door komma's (,)
 * Alles wat op 'gaat je niets aan/wil ik niet vertellen' neerkomt, vervangen door 'Zeg ik liever niet'.  
 * 'Geen voorkeur' in hetzelfde format qua capitals  
 
-‌
 Verder is er door iemand "Optie 17, optie 16" ingevuld, maar kom er niet uit waar dat voor zou moeten staan. Blanco, stemonthouding, geen idee.
 
 Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maar in 2017 waren het in ieder geval:
@@ -53,8 +48,7 @@ Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maa
 1. Forum voor Democratie  
 2. De BurgerBeweging (19 kieskringen)  
 ‌
-## CMD-voorkeuren (2 kolommen)
-‌
+## CMD-voorkeuren (2 kolommen
 * Bij het antwoord 'anders', data vervangen door het antwoord dat in de volgende vraag gegeven is  
 * Antwoorden als 'x' of '-' of 'nvt' eruit gehaald  
 * Overeenkomende/dubbele antwoorden eruit gehaald  
@@ -68,75 +62,26 @@ Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maa
 * Alles wat op 'bediening' of ' serveerder/serveerster' neerkomt vervangen door: 'Bediende'  
 * 'Front-end' vervangen door 'frontend'  
 * 'Winkelbediende' vervangen door 'winkelmedewerker'  
-
-
-
-
-
 ‌
 ## Waarom voor tech/visual gekozen
-
-
-
-
-
-‌
 * Alles met 'beide', aangepast naar 'Beide'  
 * Grammaticale fouten of spelfouten verbeterd  
 * Iets met 'Interessant' = 'Interessant'  
 * Iets met 'Leuk' = Leuk  
 * Beknopte zinnen van gemaakt  
 
-
-
-
-
-‌
 ## Wat wil je later worden
-
-
-
-
-
-‌
 Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de cleaning voor nu:
-
-
-
-
-
 ‌
 * '?'. 'geen idee' of iets in die trant, veranderen in 'Weet ik nog niet'  
 * 'Frontend Developer'-varianten veranderen naar 'Frontend Developer'  
 * Vormgever etc naar ' Visual Designer'  
 * 'Webdesign' naar 'Web Designer'  
 
-
-
-
-
-‌
 ## Geluksgetal
-
-
-
-
-
-‌
 * '00 naar 0  
 
-
-
-
-
-‌
 ## Lievelingsmerk
-
-
-
-
-
-‌
 * Alles met 'geen' naar 'Geen'  
 * Hoofdletters  
 * 'h&m divided' naar 'H&M'  
@@ -145,7 +90,6 @@ Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de
 * 'Ben niet merkengeil' en 'geef ik niets om' naar 'Geen'  
 ‌
 ## Lievelingskleur in HEX
-
 * Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
 * Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
 * Waar ipv een '#', een ' stond, vervangen door '#'  
@@ -153,25 +97,10 @@ Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de
 * Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  
 * #000 naar #000000  
 ‌
-Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit dus heb ik daar geen aanpassingen aan gedaan. 
+Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit dus heb ik daar geen aanpassingen aan gedaan. Misschien dat ik dat wel nog doe, +1 functie.
 
 ‌
 ## Social Media
-‌
 * 'Anders' uit antwoord verwijderd    
-* '6300 minuten per dag' naar '630 minuten per dag' veranderd aangezien er maar 1440 minuten inn een dag zitten  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* '6300 minuten per dag' naar '630 minuten per dag' veranderd aangezien er maar 1440 minuten in een dag zitten  
 
