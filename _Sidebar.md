@@ -9,7 +9,7 @@
 ## 🧹 Data cleaning
 * [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
 * [Data-filtering](https://github.com/deannabosschert/functional-programming/wiki/Data-filtering)
-* [Data opschonen](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
+* [Data-cleaning](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
 
 
 ## &#9881;&#128221; Documentatie
