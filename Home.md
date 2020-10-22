@@ -8,10 +8,14 @@ Mijn concept voor dit project beschreven en uitgewerkt.
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Week 1+2 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
-## &#9881;&#128221; Documentation
-* [Functional Programming <-> Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
-* [Data opschonen](https://github.com/deannabosschert/functional-programming/wiki/Data-opschonen)
+## 🧹 Data cleaning
+* [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
+* [Data-filtering](https://github.com/deannabosschert/functional-programming/wiki/Data-filtering)
+* [Data-cleaning](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
 
+
+## &#9881;&#128221; Documentatie
+* [Functional Programming Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
 ## 🖊️ Notes
 * [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege)
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
