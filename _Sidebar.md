@@ -6,8 +6,12 @@
 ## &#128467; Logboek
 * [Logboek](https://github.com/deannabosschert/functional-programming-2021/wiki/Logboek)
 
-## &#9881;&#128221; Documentatie
+## 🧹 Data cleaning
+* [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
 * [Data opschonen](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
+
+
+## &#9881;&#128221; Documentatie
 * [Functional Programming Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
 
 ## 🖊️  Notes
