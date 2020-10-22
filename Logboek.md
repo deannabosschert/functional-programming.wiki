@@ -18,11 +18,12 @@
 
 ## Woensdag
 - Kijken naar wat ik al handmatig gecleaned heb en wat een nuttige bijbehorende functie zou zijn geweest (zie docs van Datavisualisatie 2+3)
-  
+- Poging tot het schrijven van een complex scripje waarmee ik data lokaal wegschrijf op nette wijze, bij nader inzien laat ik dat even lekker voor wat het is en parkeer ik dat wel op een aparte branch.
 
 
 ## Donderdag
-
+- Blokken voor m'n herkansing van DV2 
+- Wiki updaten met wat ik aan data cleaning uitgevoerd heb
 
 
 ## Vrijdag
