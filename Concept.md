@@ -24,8 +24,7 @@ Onderzoeksvraag: welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen
 Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq
 
 Stel zo veel mogelijk onderzoeksvragen op mbt tijdsframes!
-
-
+Onderzoeksvraag: is er in de buurt van Coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?
 
 ***
 
