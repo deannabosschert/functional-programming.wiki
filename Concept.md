@@ -1,0 +1,17 @@
+# Auto’s in de stad
+
+## Onderwerp: Milieuzones
+Iets met 'waar mag ik allemaal parkeren met m'n diesel'?
+
+### Stakeholders
+* Dieseleigenaren van buiten de milieuzone 
+* Dieseleigenaren van binnen de milieuzone 
+* Inwonenden van de stad
+* Gemeente
+* De komende generatie
+
+### Mogelijke datasets
+
+* https://www.cbs.nl/nl-nl/nieuws/2016/29/aantal-oude-diesels-daalt-na-2010-met-twee-derde
+* Hoeveelheid eigenaren van diesels?
+
