@@ -23,7 +23,7 @@ Hoe zit het met invalideparkeren; zijn er eigenlijk bijv nog busjes die veelal o
 Onderzoeksvraag: welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een Corona-avondklok wordt ingevoerd?
 Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq
 
-Stel zo veel mogelijk onderzoeksvragen op mbt tijdsframes!
+Stel zo veel mogelijk onderzoeksvragen op mbt tijdsframes!     
 Onderzoeksvraag: is er in de buurt van Coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?
 
 ***
