@@ -18,3 +18,7 @@ Hoe zit het met invalideparkeren; zijn er eigenlijk bijv nog busjes die veelal o
 * https://www.cbs.nl/nl-nl/nieuws/2016/29/aantal-oude-diesels-daalt-na-2010-met-twee-derde
 * Hoeveelheid eigenaren van diesels?
 
+## Ander onderwerp
+### Brainstorm
+Onderzoeksvraag: welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een coronaavondklok wordt ingevoerd?
+Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq
