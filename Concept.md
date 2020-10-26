@@ -1,8 +1,10 @@
 # Auto’s in de stad
 
 ## Onderwerp: Milieuzones
+### Brainstorm
 Iets met 'waar mag ik allemaal parkeren met m'n diesel'?   
 Wat zijn de zones waarin je nog mag parkeren?
+Hoe zit het met invalideparkeren; zijn er eigenlijk bijv nog busjes die veelal op diesel rijden?
 
 ### Stakeholders
 * Dieseleigenaren van buiten de milieuzone 
