@@ -43,16 +43,16 @@ Om iig een grosse tijdsverspilling aan een wegschrijfscriptje te voorkomen want 
 
 # Week 2
 ## Maandag
-* Eerste ding
-* Tweede ding
-
+Onderzoeksvraag opgesteld
+Creëren van modules
 
 ## Dinsdag
-
+Promise chain uitgewerkt
+Alles weer naar EJS omgezet en 11ty voor de output van een static site ivm privacygevoelige data van enquete
 
 
 ## Woensdag
-
+- [ ] Nieuwe branch aanmaken voor splitsen van enquete-exercise en Volkskrant-opdracht
 
 
 ## Donderdag
