@@ -33,27 +33,28 @@ Voor nu mss het chillste om 1 kolom te pakken en daar een js file voor te maken 
 Om iig een grosse tijdsverspilling aan een wegschrijfscriptje te voorkomen want dat was woensdag geen succes lol, en dan kan je wat makkelijker/sneller doorpakken. Beetje het codepen-idee.
 
 ## Zaterdag
-
+Lots of 💤 's
 
 
 ## Zondag
+More 😴 's
 
 
-
+***
 
 # Week 2
 ## Maandag
-Onderzoeksvragen opgesteld
-Datasets geëxploreerd
-Creëren van modules
+* Onderzoeksvragen opgesteld
+* Datasets geëxploreerd
+* Creëren van modules
 
 ## Dinsdag
-Promise chain uitgewerkt
-Alles weer naar EJS omgezet en 11ty voor de output van een static site ivm privacygevoelige data van enquete
+* Promise chain uitgewerkt
+* Alles weer naar EJS omgezet en 11ty voor de output van een static site ivm privacygevoelige data van enquete
 
 
 ## Woensdag
-- [ ] Nieuwe branch aanmaken voor splitsen van enquete-exercise en Volkskrant-opdracht
+- [ ] Nieuwe branch aanmaken voor splitsen van enquête-exercise en Volkskrant-opdracht
 
 
 ## Donderdag
