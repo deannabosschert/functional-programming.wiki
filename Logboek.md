@@ -28,8 +28,8 @@
 
 ## Vrijdag
 Vragen tijdens gesprek:
-Wat is handig qua folder structure? Of iig organisatie?
-Voor nu mss het chillste om 1 kolom te pakken en daar een js file voor te maken per stuk?
+* Wat is handig qua folder structure? Of iig organisatie?  
+Voor nu mss het chillste om 1 kolom te pakken en daar een js file voor te maken per stuk?   
 Om iig een grosse tijdsverspilling aan een wegschrijfscriptje te voorkomen want dat was woensdag geen succes lol, en dan kan je wat makkelijker/sneller doorpakken. Beetje het codepen-idee.
 
 ## Zaterdag
@@ -43,7 +43,8 @@ Om iig een grosse tijdsverspilling aan een wegschrijfscriptje te voorkomen want 
 
 # Week 2
 ## Maandag
-Onderzoeksvraag opgesteld
+Onderzoeksvragen opgesteld
+Datasets geëxploreerd
 Creëren van modules
 
 ## Dinsdag
