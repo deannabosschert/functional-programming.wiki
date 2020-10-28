@@ -4,15 +4,15 @@ Tijdens dit project heb ik een aantal peer reviews gedaan:
 # Onderzoeksvraag
 Hiervoor heb ik issues ingeschoten bij mijn teamgenoten. Ik hoefde er maar twee te reviewen; Brian had nog geen readme dus reviewde ik Zekkie in de plaats, tijdens de standup gaf Mohamed aan nog een piecie te strugglen met zijn vragen en heb ik ook naar de zijne gekeken. Daarna heb ik alsnog een issue ingeschoten bij Brian en dacht ik van 'naja, kan ik net zo goed ook bij Sam nog een inschieten, dan heb ik 't hele team gehad'.
 
-## [Jelmer](https://github.com/Jelmerovereem/functional-programming/issues/2#issue-731443988)
+## [Jelmer](https://github.com/Jelmerovereem/functional-programming/issues/2tweeissue-731443988)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
-# TL;DR
+## TL;DR
 Specificeer je hoofdvraag (--> + deelvragen) zodat je niet from the start al een overload aan variabelen gebruikt. 
 M'n persoonlijke advies is om ofwel te kiezen tussen _easiest_ of _cheapest_, ofwel je deelvragen een stuk minder complex te maken met minder variabelen
 
-# Issue ✨ 
+## Issue ✨ 
 Je hebt momenteel het volgende als onderzoeksvraag:
 
 > What is the easiest and cheapest way to park in the city throughout the Netherlands?
@@ -43,11 +43,11 @@ Na specificatie kun je ook al je grafiekschetsen maken op basis van je aanname
 ![we've got issues gif](https://media.giphy.com/media/35GJInYKR8WZ4XxlcB/giphy.gif)
 </details>
 
-## [Zekkie](https://github.com/ZekkieB/functional-programming/issues/2#issue-731465246)
+## [Zekkie](https://github.com/ZekkieB/functional-programming/issues/2tweeissue-731465246)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
-# Onderzoeksvraag ✨
+## Onderzoeksvraag ✨
 Je hebt momenteel het volgende als onderzoeksvraag:
 > How many parkingmeters got added trough a year within a certain city?
 
@@ -66,13 +66,13 @@ Ik denk dat als je gaat voor "**4 variabelen** aanhouden", dat voldoende is.
 ![we've got issues](https://media.giphy.com/media/LjztUvjXZ1Ti5CYLTv/giphy.gif)
 </details>
 
-## [Mohamed](https://github.com/lamartm/functional-programming/issues/4#issue-731575694)
+## [Mohamed](https://github.com/lamartm/functional-programming/issues/4tweeissue-731575694)
 <details>
   <summary><strong>Ingeschoten issue 1 (click to expand)</summary>
 
-  [Link to issue](https://github.com/lamartm/functional-programming/issues/3#issue-731569285)
+  [Link to issue](https://github.com/lamartm/functional-programming/issues/3tweeissue-731569285)
 
-# Feedback ✨ 
+## Feedback ✨ 
 Zou je de datasets willen linken? Is makkelijker feedback geven als je als reviewer snel zelf kan kijken naar de te gebruiken dataset
 Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het linkje)`, ziet er dan zo uit: [dit is de tekst die verschijnt](http://google.nl/)
 
@@ -82,8 +82,8 @@ Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het lin
 <details>
   <summary><strong>Ingeschoten issue 2 (click to expand)</summary>
 
-  [Link to issue](https://github.com/lamartm/functional-programming/issues/4#issue-731575694)
-# Feedback ✨
+  [Link to issue](https://github.com/lamartm/functional-programming/issues/4tweeissue-731575694)
+## Feedback ✨
 Je kunt je onderzoeksvraag al een stuk interessanter maken als je specificeert.
 
 > Wat zijn de verschillen van de carpool-locaties binnen Nederland?    
@@ -102,15 +102,15 @@ Verder zou ik wel even in het begin van je readme, een korte omschrijving geven 
 
 
 
-## [Brian](https://github.com/bbawuah/functional-programming/issues/1#issue-731615916)
+## [Brian](https://github.com/bbawuah/functional-programming/issues/1tweeissue-731615916)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
-# ⚙️ Onderzoeksvraag
-## 📁 Part of repo: Readme
+## ⚙️ Onderzoeksvraag
+### 📁 Part of repo: Readme
 
-## 🖊️ Issue
-### Begrijp je de onderzoeksvraag die in de Readme staat?   
+### 🖊️ Issue
+#### Begrijp je de onderzoeksvraag die in de Readme staat?   
 Ik mis nog een readme; voeg deze zsm toe met een titel, korte omschrijving van het project, installatieinstructies en vooral:
 een onderzoeksvraag met deelvragen, zoals hieronder omschreven (credits naar [Laurens](https://github.com/razpudding)):
 
@@ -133,18 +133,18 @@ een onderzoeksvraag met deelvragen, zoals hieronder omschreven (credits naar [La
 Hoe zit het met de beschikbaarheid van invalide parkeerplaatsen in NL?
 * Hoeveel invalide/niet invalide parkeerplaatsen: assumptie: ik verwacht dat er 1/100 zijn maar minimaal 2 per totale parkeerplaats
 * Per gebied? assumptie: ik verwacht dat in gebied met veel oude mensen meer iv-plekken zijn
-* Grote verschillen tussen bepaalde regio's (gecorrigeerd naar aantal bewoners antuurlijk)
+* Grote verschillen tussen bepaalde regio's (gecorrigeerd naar aantal bewoners natuurlijk)
 * Is er wettelijk iets vastgelegd over minimum aantal, verhouding?
 * Waar zijn de iv-parkeerplaatsen in een stad? Kan je dicht bij het centrum komen?
 * Data: [datasets]
 * Schets: heatmap van NL met verhouding iv-parkeerplek/niet iv-parkeerplek
 
 
-### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
+#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
 Zodra je een onderzoeksvraag hebt, geef een gil, dan kan ik opnieuw/verdere feedback geven :)
 
-## 📈 Recommendation
-### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
+### 📈 Recommendation
+#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
 Zelfde als hierboven; lemme know zodra je je readme hebt gefixt :)
 
 ![we've got issues](https://media.giphy.com/media/LSX49vHf7JHGyGjrC0/giphy.gif)
@@ -152,15 +152,15 @@ Zelfde als hierboven; lemme know zodra je je readme hebt gefixt :)
 
 </details>
 
-## [Sam](https://github.com/SamSlotemaker/functional-programming/issues/2#issue-731643455)
+## [Sam](https://github.com/SamSlotemaker/functional-programming/issues/2tweeissue-731643455)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
-# ⚙️ Onderzoeksvraag
-## 📁 Part of repo: Readme
+## ⚙️ Onderzoeksvraag
+### 📁 Part of repo: Readme
 
-## 🖊️ Issue
-### Begrijp je de onderzoeksvraag die in de Readme staat?   
+### 🖊️ Issue
+#### Begrijp je de onderzoeksvraag die in de Readme staat?   
 > Waar ontstaan prijsverschillen bij het parkeren in Nederland?
 
 Ik vind de onderzoeksvraag nog wat vaag; ik zie niet gelijk wat je bedoelt met 'prijsverschillen'.
@@ -179,15 +179,15 @@ Wat hierbij helpt is om een soort '5W's-structuur' aan te houden:
 * Waarom: om te kijken of er een stijging(groei) of daling(krimp) in de aantallen zit
 
 
-### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
+#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
 - Worden er op parkeerplaatsen met een duur uurtarief, jaarlijks meer parkeermeters bijgebouwd dan op goedkopere parkeerplaatsen?
 - Is er voor veelgebruikte parkeerplaatsen, een trend te zien over de afgelopen 5 jaar waarin meters over het algemeen ofwel weggehaald of bijgeplaatst worden?
 
-## 📈 Recommendation
-### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
+### 📈 Recommendation
+#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
 Een dataset met de populariteit van parkeerplaatsen; hoe vaak ze bezocht/gebruikt worden, of de bezetting gemiddeld veel of weinig is.
 
-### Readme markup
+#### Readme markup
 Ik zie dat je vaak hebt dat een zin op dezelfde regel komt te staan terwijl je in je markdown wel hebt aangegeven dat er een enter tussen zit; als je vlak achter je zin, na de punt, 4 spaties zet, komt de volgende zin wel op de volgende regel te staan.
 
 ***
