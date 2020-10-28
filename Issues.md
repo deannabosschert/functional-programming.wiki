@@ -83,12 +83,20 @@ Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het lin
   <summary><strong>Ingeschoten issue 2 (click to expand)</summary>
 
   [Link to issue](https://github.com/lamartm/functional-programming/issues/4#issue-731575694)
+# Feedback ✨
+Je kunt je onderzoeksvraag al een stuk interessanter maken als je specificeert.
 
-# Feedback ✨ 
-Zou je de datasets willen linken? Is makkelijker feedback geven als je als reviewer snel zelf kan kijken naar de te gebruiken dataset
-Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het linkje)`, ziet er dan zo uit: [dit is de tekst die verschijnt](http://google.nl/)
+> Wat zijn de verschillen van de carpool-locaties binnen Nederland?    
 
-![issues gif](https://media.giphy.com/media/ekje2HEQqJW7cE9SIJ/giphy.gif)
+is bijvoorbeeld nog niet zo veelzeggend.
+
+Het wordt al interessanter als je vraagt:
+> Waar in Nederland ben ik als gehandicapte het beste af indien ik wil carpoolen?
+> Waar in Nederland kan ik het beste carpoolen met m'n Tesla?
+
+Verder zou ik wel even in het begin van je readme, een korte omschrijving geven van wat carpoolen is en waarvoor die carpoolplaatsen nou precies zijn/hoe ze gebruikt worden.
+
+![issues gif](https://media.giphy.com/media/LSX49vHf7JHGyGjrC0/giphy.gif)
 
 </details>
 
