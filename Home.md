@@ -2,9 +2,9 @@ In deze wiki kun je het volgende vinden:
 
 ## &#128203; Project
 Mijn concept voor dit project beschreven en uitgewerkt. Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten.
-* [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
-* [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Issues)
-
+* [Concept](https://github.com/deannabosschert/functional-programming-2021/wiki/Concept)
+* [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
+* [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
 
 ## &#128467; Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
