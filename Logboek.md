@@ -51,11 +51,16 @@ More 😴 's
 ## Dinsdag
 * Promise chain uitgewerkt
 * Alles weer naar EJS omgezet en 11ty voor de output van een static site ivm privacygevoelige data van enquete
+* Modules refactored
+* Alles weer naar Nunjucks omgezet en data dynamisch gerenderd
 
 
 ## Woensdag
 - [ ] Nieuwe branch aanmaken voor splitsen van enquête-exercise en Volkskrant-opdracht
-
+- [x] Readme updaten
+- [x]  Onderzoeksvragen uitwerken en aanvullen
+- [ ]  Bijbehorende datasets zoeken een variabelen noteren
+- [ ]  Schets maken van mogelijke visualisatie(s) van deze data
 
 ## Donderdag
 
