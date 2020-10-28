@@ -1,5 +1,5 @@
 Tijdens dit project heb ik een aantal peer reviews gedaan.    
-Voor de issues die anderen tijdens de peer reviews bij mij in konden schieten, heb ik per onderwerp een [issue template](https://github.com/deannabosschert/functional-programming/issues/new/choose) geschreven. Zie het hoofdstuk [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues) in deze wiki voor meer info.
+Voor de issues die anderen tijdens de peer reviews bij mij in konden schieten, heb ik per onderwerp een [issue template](https://github.com/deannabosschert/functional-programming/issues/new/choose) geschreven. Zie het hoofdstuk [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues) in deze wiki voor meer info over welke bij mij zijn ingeschoten.
 
 
 # Onderzoeksvraag
