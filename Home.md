@@ -3,6 +3,8 @@ In deze wiki kun je het volgende vinden:
 ## &#128203; Project
 Mijn concept voor dit project beschreven en uitgewerkt.
 * [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
+* [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Issues)
+
 
 ## &#128467; Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
