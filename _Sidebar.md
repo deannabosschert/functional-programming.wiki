@@ -2,7 +2,9 @@
 
 ## &#128203; Project
 * [Concept](https://github.com/deannabosschert/functional-programming-2021/wiki/Concept)
-* [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Issues)
+* [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
+* [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
+
 
 ## &#128467; Logboek
 * [Logboek](https://github.com/deannabosschert/functional-programming-2021/wiki/Logboek)
