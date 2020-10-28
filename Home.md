@@ -1,7 +1,7 @@
 In deze wiki kun je het volgende vinden:
 
 ## &#128203; Project
-Mijn concept voor dit project beschreven en uitgewerkt.
+Mijn concept voor dit project beschreven en uitgewerkt. Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten.
 * [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Issues)
 
