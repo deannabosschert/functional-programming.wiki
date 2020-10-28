@@ -46,6 +46,7 @@ Na specificatie kun je ook al je grafiekschetsen maken op basis van je aanname
 ## [Zekkie](https://github.com/ZekkieB/functional-programming/issues/2#issue-731465246)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
+
 # Onderzoeksvraag ✨
 Je hebt momenteel het volgende als onderzoeksvraag:
 > How many parkingmeters got added trough a year within a certain city?
@@ -70,6 +71,7 @@ Ik denk dat als je gaat voor "**4 variabelen** aanhouden", dat voldoende is.
   <summary><strong>Ingeschoten issue 1 (click to expand)</summary>
 
   [Link to issue](https://github.com/lamartm/functional-programming/issues/3#issue-731569285)
+
 # Feedback ✨ 
 Zou je de datasets willen linken? Is makkelijker feedback geven als je als reviewer snel zelf kan kijken naar de te gebruiken dataset
 Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het linkje)`, ziet er dan zo uit: [dit is de tekst die verschijnt](http://google.nl/)
@@ -81,6 +83,7 @@ Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het lin
   <summary><strong>Ingeschoten issue 2 (click to expand)</summary>
 
   [Link to issue](https://github.com/lamartm/functional-programming/issues/4#issue-731575694)
+
 # Feedback ✨ 
 Zou je de datasets willen linken? Is makkelijker feedback geven als je als reviewer snel zelf kan kijken naar de te gebruiken dataset
 Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het linkje)`, ziet er dan zo uit: [dit is de tekst die verschijnt](http://google.nl/)
@@ -144,6 +147,7 @@ Zelfde als hierboven; lemme know zodra je je readme hebt gefixt :)
 ## [Sam](https://github.com/SamSlotemaker/functional-programming/issues/2#issue-731643455)
 <details>
   <summary><strong>Ingeschoten issue (click to expand)</summary>
+
 # ⚙️ Onderzoeksvraag
 ## 📁 Part of repo: Readme
 
