@@ -9,14 +9,14 @@ Voor deze reviews heb ik per onderwerp een [issue template](https://github.com/d
 <details>
   <summary><strong> See template (click to expand)</summary>
 
-# ⚙️Issue
-## 📁 Part of repo
+### ⚙️Issue
+#### 📁 Part of repo
 _about what part of my repo is this issue? e.g. index.html, app.js, readme.md, etc_
 
-## 🖊️ Issue itself
+#### 🖊️ Issue itself
 _what is this issue about?_
 
-## 📈Recommendation
+#### 📈Recommendation
 _what would you recommend (instead)?_
 
 
@@ -31,18 +31,18 @@ _what would you recommend (instead)?_
 <details>
   <summary><strong> See template (click to expand)</summary>
 
-# ⚙️ Onderzoeksvraag
-## 📁 Part of repo: Readme
+### ⚙️ Onderzoeksvraag
+### 📁 Part of repo: Readme
 
-## 🖊️ Issue
-### Begrijp je de onderzoeksvraag die in de Readme staat?   
+### 🖊️ Issue
+#### Begrijp je de onderzoeksvraag die in de Readme staat?   
 _[zet hier je antwoord neer]_
 
-### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
+#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
 _[zet hier je antwoord neer]_
 
-## 📈 Recommendation
-### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
+### 📈 Recommendation
+#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
 _[zet hier je antwoord neer]_
 
 
