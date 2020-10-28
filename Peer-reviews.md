@@ -1,10 +1,12 @@
-Tijdens dit project heb ik een aantal peer reviews gedaan:
+Tijdens dit project heb ik een aantal peer reviews gedaan.    
+Voor de issues die anderen tijdens de peer reviews bij mij in konden schieten, heb ik per onderwerp een [issue template](https://github.com/deannabosschert/functional-programming/issues/new/choose) geschreven.
 
 
 # Onderzoeksvraag
-Hiervoor heb ik issues ingeschoten bij mijn teamgenoten. Ik hoefde er maar twee te reviewen; Brian had nog geen readme dus reviewde ik Zekkie in de plaats, tijdens de standup gaf Mohamed aan nog een piecie te strugglen met zijn vragen en heb ik ook naar de zijne gekeken. Daarna heb ik alsnog een issue ingeschoten bij Brian en dacht ik van 'naja, kan ik net zo goed ook bij Sam nog een inschieten, dan heb ik 't hele team gehad'.
+Hiervoor heb ik issues ingeschoten bij mijn teamgenoten.     
+Ik hoefde er maar twee te reviewen; Brian had nog geen readme dus reviewde ik Zekkie in de plaats, tijdens de standup gaf Mohamed aan nog een piecie te strugglen met zijn vragen en heb ik ook naar de zijne gekeken. Daarna heb ik alsnog een issue ingeschoten bij Brian en dacht ik van 'naja, kan ik net zo goed ook bij Sam nog een inschieten, dan heb ik 't hele team gehad'.
 
-Zoals je ziet houd ik van emojis en gifjes; dat houdt de toon wat luchtiger en maakt het allemaal nét wat leuker.
+Zoals je ziet houd ik van emojis en gifjes; dat houdt de toon wat luchtiger en maakt het allemaal nét wat leuker. Agree to disagree, #sorrynotsorry.
 
 ## [Jelmer](https://github.com/Jelmerovereem/functional-programming/issues/2tweeissue-731443988)
 <details>
