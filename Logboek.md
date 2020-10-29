@@ -61,9 +61,15 @@ More 😴 's
 - [x]  Onderzoeksvragen uitwerken en aanvullen
 - [ ]  Bijbehorende datasets zoeken een variabelen noteren
 - [ ]  Schets maken van mogelijke visualisatie(s) van deze data
+* Wiki uitgewerkt met alles (issues, peer reviews, etc)
 
 ## Donderdag
-
+* College(s) gevolgd
+* Geprobeerd m'n github credentials weer terug naar m'n main account te krijgen maar dat is echt een gedrocht van een taak. Laptop besluit nu ook om ermee te kappen voor vandaag, pittig irritant.
+* Alle code gerefactored voor de peer reviews
+* Issue template geschreven voor de rubric
+* Rubric-page in wiki aangemaakt
+* Peer review bij Zekkie gedaan
 
 
 ## Vrijdag
