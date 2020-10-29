@@ -4,8 +4,20 @@ Code snippets incoming.
 # Algemeen
 
 ## ID
-‌
-Ik heb een nieuwe kolom met een ID bij elke rij toegevoegd ('Persoon'), van 1-93.
+Indien de individuele personen relevant zouden zijn, zou een nieuwe kolom met een ID bij elke rij toegevoegd hebben, wat resulteert in een array van id-objecten die op zichzelf ook weer een object bevatten. Dat zou dan als volgt eruit zien:
+
+```js
+  const Questionnaire = [{
+      "Persoon 1": {
+        "geboortedatum": "13-01-1994",
+        "rijbewijs": "ja"
+      },
+      "Persoon 2": {
+        "geboortedatum": "02-02-1997",
+        "rijbewijs": "nee"
+      }]
+```
+
 
 ## Duplicate Entries
 ‌
