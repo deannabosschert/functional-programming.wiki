@@ -66,6 +66,8 @@ More 😴 's
 ## Donderdag
 * College(s) gevolgd
 * Geprobeerd m'n github credentials weer terug naar m'n main account te krijgen maar dat is echt een gedrocht van een taak. Laptop besluit nu ook om ermee te kappen voor vandaag, pittig irritant.
+* Is om 18:00 eindelijk gelukt
+* Daarna geprobeerd om `git rebase`-dingen te fixen voor de commits die ik al had gedaan, heb dat uitgeprobeerd bij m'n repo [datavis-23](https://github.com/deannabosschert/datavis-23/) en is wel okay maar ik weet niet of ik nog tegen problemen aan ga lopen daarmee tijdens FP dus dat laat ik even lekker zitten voor na de beoordeling
 * Alle code gerefactored voor de peer reviews
 * Issue template geschreven voor de rubric
 * Rubric-page in wiki aangemaakt
