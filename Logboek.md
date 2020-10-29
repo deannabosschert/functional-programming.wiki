@@ -74,6 +74,13 @@ More 😴 's
 * Peer review bij Zekkie gedaan
 
 
+Verder heb ik nog ruime tijd besteed aan het echt functional maken van m'n getData functie, maar kwam ik er niet uit hoe je in
+```js
+datasource.map(person => ({
+    eyeColor: person.oogKleur
+  }))
+```, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee.
+
 ## Vrijdag
 
 
