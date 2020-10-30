@@ -82,7 +82,8 @@ datasource.map(person => ({
 ```, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee.
 
 ## Vrijdag
-
+hhhhh geprobeerd meer functions te adden, ruzie met regex en vooral functies waarbij ik wat wil doen met een nummer maar ie continub als string mee wordt gegeven
+ met rgb is het echt een ramp iig
 
 
 ## Zaterdag
