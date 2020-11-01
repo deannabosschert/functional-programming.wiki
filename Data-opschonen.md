@@ -51,7 +51,8 @@ Ik heb dit wel handmatig gedaan dus eigenlijk telt het niet zo voor functional p
 ‌
 Om de data te cleanen heb ik de volgende aanpassingen gedaan:
 
-* Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
+### Hex (#) toegevoegd
+Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
 
 ```js
 module.exports = function addHash(data, withHash) { // add hash to answers that don't start with a hash yet
@@ -67,8 +68,9 @@ module.exports = function addHash(data, withHash) { // add hash to answers that 
 }
 
 ```
-  
-* Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
+
+### Whitespace verwijderd  
+Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
 
 ```js
 module.exports = function removeWhitespace(data) { // remove excessive tabs at the start or end of a value
@@ -79,8 +81,8 @@ module.exports = function removeWhitespace(data) { // remove excessive tabs at t
 }
 
 ```
-
-* Waar een RGB-kleur ipv HEX is ingevuld, heb ik omgezet naar hexadecimaal.  
+### Rgb naar Hex
+Waar een RGB-kleur ipv HEX is ingevuld, heb ik omgezet naar hexadecimaal.  
 Ik heb hiervoor wel een package gebruikt; ik heb eerst geprobeerd zelf uit te zoeken wat de juiste berekeningen zouden (moeten) zijn maar na iets meer dan een uur zat ik van 'waar ben ik mee bezig lol' en besloot ik een package hiervoor te gebruiken. Ik had opzich ook een functie ervoor van internet kunnen halen en credits in de codecomments kunnen geven maar hey, support your npmlocals.
 
 ```js
@@ -105,8 +107,8 @@ function matchRGB(rgb) { // convert rgb answers to hex, using the rgbHex-package
 }
 
 ```
-
-* Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  . Hiervoor heb ik de kleuren van de webpagina gehaald, in excel gegooid, geëxporteerd als csv en omgezet naar JSON.
+### Plain text naar Hex
+Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  . Hiervoor heb ik de kleuren van de webpagina gehaald, in excel gegooid, geëxporteerd als csv en omgezet naar JSON.
 
 ```js
 const htmlcolors = require('../../_data/html-kleurcodes.js')
@@ -131,7 +133,7 @@ module.exports = function wordToHex(data) { // look for the matching hex in the 
 
 ```
 
-‌
+‌### Uppercase
 Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit, maar alsnog heb ik daar een aanpassing aan gedaan.
 
 ```js
