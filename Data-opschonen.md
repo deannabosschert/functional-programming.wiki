@@ -1,5 +1,22 @@
 Lijstje van wat ik heb gedaan qua data cleaning.
-Code snippets incoming.
+
+- [Algemeen](#algemeen)
+  * [ID](#id)
+  * [Duplicate Entries](#duplicate-entries)
+- [Data cleaning per kolom](#data-cleaning-per-kolom)
+  * [HEX code van de ogen](#hex-code-van-de-ogen)
+  * [Slaapkamer](#slaapkamer)
+  * [Schoenmaat](#schoenmaat)
+  * [Politieke voorkeur](#politieke-voorkeur)
+  * [CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)
+  * [Bijbaan‌](#bijbaan-)
+  * [Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)
+  * [Wat wil je later worden](#wat-wil-je-later-worden)
+  * [Geluksgetal](#geluksgetal)
+  * [Lievelingsmerk](#lievelingsmerk)
+  * [Lievelingskleur in HEX](#lievelingskleur-in-hex)
+  * [Social Media](#social-media)
+
 
 # Algemeen
 
@@ -26,6 +43,8 @@ Er zat een duplicate entry op line 68; deze heb ik uit de dataset gehaald.
 Ik heb de kolom 'hoogste bedrag ooit uitgegeven' gesorteerd A-Z om te kijken of er nog meer duplicates in zouden zitten, maar dit was gelukkig niet het geval.
 
 Daarnaast zijn de entries 11, 58 en 63 OOK hetzelfde, geen idee wie de dataset drie keer in heeft zitten vullen maar ik heb er in ieder geval twee van verwijderd.
+
+Ik heb dit wel handmatig gedaan dus eigenlijk telt het niet zo voor functional programming.
 ‌
 # Data cleaning per kolom
 ## HEX code van de ogen
