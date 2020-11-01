@@ -79,18 +79,28 @@ Verder heb ik nog ruime tijd besteed aan het echt functional maken van m'n getDa
 datasource.map(person => ({
     eyeColor: person.oogKleur
   }))
-```, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee.
+```
+, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee.
 
 ## Vrijdag
-hhhhh geprobeerd meer functions te adden, ruzie met regex en vooral functies waarbij ik wat wil doen met een nummer maar ie continub als string mee wordt gegeven
+hhhhh geprobeerd meer functions te adden, ruzie met regex en vooral functies waarbij ik wat wil doen met een nummer maar ie continu als string mee wordt gegeven
  met rgb is het echt een ramp iig
-
+rendert iig nu wel allemaal 
+- wiki update gegeven
+- folder structure herstructured
+- zie commits
+- project board aangemaakt
+- issues gemaakt met to-do's
 
 ## Zaterdag
+foto's bewerkt, getoured met de auto, boswandeling (unrelated allemaal maar hey nice to know)
 
 
 
 ## Zondag
+project board geüpdated
 
+# Week 3
+## Maandag
 
 
