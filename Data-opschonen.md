@@ -51,12 +51,99 @@ Ik heb dit wel handmatig gedaan dus eigenlijk telt het niet zo voor functional p
 ‌
 Om de data te cleanen heb ik de volgende aanpassingen gedaan:
 
-* Waar geen '#' voor stond, heb ik een '#' voor geplaatst.  
+* Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
+
+```js
+module.exports = function addHash(data, withHash) { // add hash to answers that don't start with a hash yet
+  return data.map((item) => {
+    let eyeColor = item.eyeColor
+    if (eyeColor.startsWith('#')) {
+      return {eyeColor: eyeColor}
+    } else {
+      const newEyecolor = '#'.concat(eyeColor)
+      return {eyeColor: newEyecolor}
+    }
+  })
+}
+
+```
+  
 * Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
+
+```js
+module.exports = function removeWhitespace(data) { // remove excessive tabs at the start or end of a value
+  return data.map((item) => {
+    const trimmed = item.eyeColor.trim()
+    return {eyeColor: trimmed}
+  })
+}
+
+```
+
 * Waar een RGB-kleur ipv HEX is ingevuld, heb ik omgezet naar hexadecimaal.  
-* Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  
+Ik heb hiervoor wel een package gebruikt; ik heb eerst geprobeerd zelf uit te zoeken wat de juiste berekeningen zouden (moeten) zijn maar na iets meer dan een uur zat ik van 'waar ben ik mee bezig lol' en besloot ik een package hiervoor te gebruiken. Ik had opzich ook een functie ervoor van internet kunnen halen en credits in de codecomments kunnen geven maar hey, support your npmlocals.
+
+```js
+const rgbHex = require('rgb-hex')
+
+module.exports = function rgbToHex(data) { // check for rgb answers, then convert them to hex
+  return data.map((item) => {
+    let eyeColor = item.eyeColor
+    const matches = eyeColor.substring(1, 4).match(/rgb+/g)
+    if (matches == 'rgb' || matches == 'RGB') {
+      const hexColor = matchRGB(eyeColor)
+      return {eyeColor: hexColor}
+    } else {
+      return {eyeColor: eyeColor}
+    }
+  })
+}
+
+function matchRGB(rgb) { // convert rgb answers to hex, using the rgbHex-package
+  const cleanRGB = rgb.replace(/\./gi, ',').substring(1)
+  return `#${rgbHex(cleanRGB)}`
+}
+
+```
+
+* Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  . Hiervoor heb ik de kleuren van de webpagina gehaald, in excel gegooid, geëxporteerd als csv en omgezet naar JSON.
+
+```js
+const htmlcolors = require('../../_data/html-kleurcodes.js')
+
+module.exports = function wordToHex(data) { // look for the matching hex in the htmlcolors-file
+  return data.map((item) => {
+    let eyeColor = item.eyeColor
+    const match = /^#(?:[0-9a-fA-F]{3}){1,2}$/i.test(eyeColor) // source for regex: https://stackoverflow.com/questions/1636350/how-to-identify-a-given-string-is-hex-color-format
+    if (match == false) {
+      let word = eyeColor.replace(/#/gi, '').toLowerCase()
+      for (color of htmlcolors) {
+        if (color.NL == word || color.EN == word) {
+          return {eyeColor: color.HEX}
+        }
+      }
+      return {eyeColor: eyeColor}
+    } else if (match == true) {
+      return {eyeColor: eyeColor}
+    }
+  })
+}
+
+```
+
 ‌
-Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit dus heb ik daar geen aanpassingen aan gedaan.
+Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit, maar alsnog heb ik daar een aanpassing aan gedaan.
+
+```js
+module.exports = function toUpperCase(lowercase) { // convert all values to uppercase
+  return lowercase.map((item) => {
+    let uppercase = item.eyeColor.toUpperCase()
+    return {eyeColor: uppercase}
+  })
+}
+
+```
+
 ‌
 ## Slaapkamer
 Hier heb ik de punten (.) vervangen door komma's (,).
