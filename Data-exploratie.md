@@ -18,7 +18,7 @@ De gevonden waarden inclusief drie samples zijn:
 
 
 ## Datacleaning
-Ik heb een snelle indicatie gemaakt van 'vieze' data:
+Ik heb een snelle indicatie gemaakt van 'vieze' data in de dataset (er zitten er natuurlijk nog veel meer in, maar hier vast een paar voorbeelden):
 
 ### Plaatsen (coördinaten)
 Bij dit soort vragen is het gewenste antwoord in een format van "52.166031, 4.478311". Er wordt daarentegen geantwoord met coordinaten tussen haakjes, met enkele coordinaten, helemaal niets (null), of in tekst de plaatsnaam.
