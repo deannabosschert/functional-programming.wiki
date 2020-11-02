@@ -135,7 +135,7 @@ module.exports = function wordToHex(data) { // look for the matching hex in the 
 
 ```
 
-‌### Uppercase
+‌### Uppercase   
 Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit, maar alsnog heb ik daar een aanpassing aan gedaan.
 
 ```js
