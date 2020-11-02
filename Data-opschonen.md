@@ -51,6 +51,8 @@ Ik heb dit wel handmatig gedaan dus eigenlijk telt het niet zo voor functional p
 ‌
 Om de data te cleanen heb ik de volgende aanpassingen gedaan:
 
+**VERSIE 1 van m'n patterns;** want ik heb nog een versie 2 bij [Lievelingskleur in HEX](#lievelingskleur-in-hex) die actually functional is.
+
 ### Hex (#) toegevoegd
 Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
 
