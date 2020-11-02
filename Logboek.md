@@ -1,4 +1,6 @@
-# Week 1
+Disclaimer: dit logboek is uit de losse pols geschreven en zal voor een beoordeling ofc nog een stuk netter worden geschreven :)
+
+# Week 1 
 ## Maandag
 - Introductie van het vak
 - Kennismaking met het team en de opdrachtgever
@@ -98,9 +100,12 @@ foto's bewerkt, getoured met de auto, boswandeling (unrelated allemaal maar hey 
 
 
 ## Zondag
-project board geüpdated
+project board geüpdated, aan de variable-issue gezeten
 
 # Week 3
 ## Maandag
-
+Hele dag in video calls gezeten met eerstejaars
+wel standup gehost
+alle functies functional gemaakt
+nog een column geadd voor surveydatacleaning
 
