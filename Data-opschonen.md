@@ -51,7 +51,20 @@ Ik heb dit wel handmatig gedaan dus eigenlijk telt het niet zo voor functional p
 ‌
 Om de data te cleanen heb ik de volgende aanpassingen gedaan:
 
-**VERSIE 1 van m'n patterns;** want ik heb nog een versie 2 bij [Lievelingskleur in HEX](#lievelingskleur-in-hex) die actually functional is.
+**VERSIE 1.0 van m'n patterns;** want ik heb nog een versie 2.0 bij [Lievelingskleur in HEX](#lievelingskleur-in-hex) die actually functional is ipv hardcoded 'eyeColor'-variabelen.
+
+Ik haalde de data op middels
+
+```js
+module.exports = function getData(datasource, variable) { // get data from questionnaire file
+  return new Promise((resolve, reject) => {
+    const colors = datasource.map(item => ({
+      [variable]: item[variable]
+    }))
+    resolve(colors)
+  })
+}
+```
 
 ### Hex (#) toegevoegd
 Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
@@ -135,7 +148,7 @@ module.exports = function wordToHex(data) { // look for the matching hex in the 
 
 ```
 
-‌### Uppercase   
+### Uppercase
 Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit, maar alsnog heb ik daar een aanpassing aan gedaan.
 
 ```js
@@ -212,17 +225,150 @@ Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de
 * 'Ben niet merkengeil' en 'geef ik niets om' naar 'Geen'  
 ‌
 ## Lievelingskleur in HEX
-* Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
-* Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
 * Waar ipv een '#', een ' stond, vervangen door '#'  
-* Waar een RGB-kleur ipv HEX is ingevuld, heb ik omgezet naar hexadecimaal.  
-* Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  
 * #000 naar #000000  
-‌
-Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit dus heb ik daar geen aanpassingen aan gedaan. Misschien dat ik dat wel nog doe, +1 functie.
+
+Alles geïmporteerd voor Eleventy middels
+```js
+const CleanColors = require('../lib/clean-colors.js')
+const RenderColors = require('../lib/render-colors.js')
+
+// export de async functie, die wacht dan weer to CleanEyecolor is uitgevoerd, return dan de door die functie gereturnde waarde en render deze dan
+// dit is async aangezien er komende week nog meer uit te voeren functies bijkomen die asynchroon uitgevoerd mogen worden
+module.exports = async () => {
+  return eyeColors = await CleanColors('favoriteColor')
+  .then(data => RenderColors(data, 'favoriteColor'))
+}
+```
+
+waarbij ik de cleaning uitvoer middels
+
+```js
+const questionnaire = require('../_data/Survey_Information_Design_clean-parsed.js')
+const getData = require('./filters/get-data.js')
+const removeWhitespace = require('./filters/remove-whitespace.js')
+const addHash = require('./filters/add-hash.js')
+const toUpperCase = require('./filters/to-uppercase.js')
+const wordToHex = require('./filters/word-to-hex.js')
+const rgbToHex = require('./filters/rgb-to-hex.js')
+
+// I should refactor everything in a way that I map over the values at first, then filter and reduce instead of repeating to map
+// I should also swap the adding of the hash and the converting..
+
+module.exports = async (variable) => {
+  try {
+    return cleanColors = await getData(questionnaire, variable) // wait for data
+      .then(data => removeWhitespace(data, variable)) // remove whitespace
+      .then(trimmed => addHash(trimmed, variable)) // add hashtag
+      .then(withHash => wordToHex(withHash, variable)) // convert text to hex
+      .then(allColors => rgbToHex(allColors, variable)) // convert rgb to hex
+      .then(cleanHEX => toUpperCase(cleanHEX, variable)) // make uppercase
+  } catch (err) {
+    console.error(err)
+  }
+}
+```
+
+Ik fetch hierin de data middels
+
+```js
+module.exports = function getData(datasource, variable) { // get data from questionnaire file
+  return new Promise((resolve, reject) => {
+    const colors = datasource.map(item => ({
+      [variable]: item[variable]
+    }))
+    resolve(colors)
+  })
+}
+```
+
+### Hex (#) toegevoegd
+Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
+
+```js
+module.exports = function addHash(data, variable) { // add hash to answers that don't start with a hash yet
+  return data.map((item) => {
+    if (item[variable].startsWith('#')) {
+      return {[variable]: item[variable]}
+    } else {
+      return {[variable]: '#'.concat(item[variable])}
+    }
+  })
+}
+```
+
+### Whitespace verwijderd  
+Waar een spatie in het antwoord verwerkt zat, heb ik deze uitgehaald  
+
+```js
+module.exports = function removeWhitespace(data, variable) { // remove excessive tabs at the start or end of a value
+  return data.map((item) => {
+    return {[variable]: item[variable].trim()}
+  })
+}
+```
+
+### Rgb naar Hex
+Waar een RGB-kleur ipv HEX is ingevuld, heb ik omgezet naar hexadecimaal.  
+Ik heb hiervoor wel een package gebruikt; ik heb eerst geprobeerd zelf uit te zoeken wat de juiste berekeningen zouden (moeten) zijn maar na iets meer dan een uur zat ik van 'waar ben ik mee bezig lol' en besloot ik een package hiervoor te gebruiken. Ik had opzich ook een functie ervoor van internet kunnen halen en credits in de codecomments kunnen geven maar hey, support your npmlocals.
+
+```js
+const rgbHex = require('rgb-hex')
+
+module.exports = function rgbToHex(data, variable) { // check for rgb answers, then convert them to hex
+  return data.map((item) => {
+    const matches = item[variable].substring(1, 4).match(/rgb+/g) // check if the string (without the hash) has 'rgb' in it
+    if (matches == 'rgb' || matches == 'RGB') {
+      return {[variable]: matchRGB(item[variable])}
+    } else {
+      return {[variable]: item[variable]}
+    }
+  })
+}
+
+function matchRGB(rgb) { // convert rgb answers to hex, using the rgbHex-package
+  const cleanRGB = rgb.replace(/\./gi, ',').substring(1)
+  return `#${rgbHex(cleanRGB)}`
+}
+
+```
+### Plain text naar Hex
+Waar alleen een kleur is ingevuld als 'lichtblauw' of 'bruin', heb ik de data vervangen met de bijbehorende algemene hex-kleur volgens de Web Colors standaarden  . Hiervoor heb ik de kleuren van de webpagina gehaald, in excel gegooid, geëxporteerd als csv en omgezet naar JSON.
+
+```js
+const htmlcolors = require('../../_data/html-kleurcodes.js')
+
+module.exports = function wordToHex(data, variable) { // look for the matching hex in the htmlcolors-file
+  return data.map((item) => {
+    const match = /^#(?:[0-9a-fA-F]{3}){1,2}$/i.test(item[variable]) // source for regex: https://stackoverflow.com/questions/1636350/how-to-identify-a-given-string-is-hex-color-format
+    if (match == false) {
+      let word = item[variable].replace(/#/gi, '').toLowerCase()
+      for (color of htmlcolors) {
+        if (color.NL == word || color.EN == word) {
+          return {[variable]: color.HEX}
+        }
+      }
+      return {[variable]: item[variable]}
+    } else if (match == true) {
+      return {[variable]: item[variable]}
+    }
+  })
+}
+```
+
+### Uppercase
+Of het verder met uppercase of lowercase-letters moet, ligt aan de programmeertaal. Voor CSS maakt het momenteel gelukkig geen zak uit, maar alsnog heb ik daar een aanpassing aan gedaan.
+
+```js
+module.exports = function toUpperCase(data, variable) { // convert all values to uppercase
+  return data.map((item) => {
+    return {[variable]: item[variable].toUpperCase()}
+  })
+}
+```
 
 ‌
+
 ## Social Media
 * 'Anders' uit antwoord verwijderd    
 * '6300 minuten per dag' naar '630 minuten per dag' veranderd aangezien er maar 1440 minuten in een dag zitten  
-
