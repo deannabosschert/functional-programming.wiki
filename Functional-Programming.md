@@ -141,8 +141,9 @@ Schrijf eerst je filter;
 
 # Hoe heb ik dit toegepast?
 _(en wat zou ik nog kunnen refactoren)_     
-Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.  
-De data wordt per kolom middels promise chaining in 1 file gedaan om zo alles goed gescheiden te houden.
+Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.     
+De data wordt per kolom middels promise chaining in 1 file gedaan om zo alles goed gescheiden te houden.     
+Daarnaast heb ik geen global variables gebruikt, en gebruik ik alleen een soort for-loop binnen eleventy.        
    
 Momenteel geef ik wel twee variabelen mee; de input, en bijbehorende variabele/columnnaam. Dit kan ik tackelen door de columnnaam gewoon in de data te verwerken/de naam daaruit te halen. Heb ik alleen geen tijd meer voor gehad, en is niet extreem vuil als ik het laat zoals het is.
 
