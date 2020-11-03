@@ -2,11 +2,11 @@
 TL;DR: je houdt je variabelen binnen de functies, cluttered daarmee niet de global scope en zorgt er zo voor dat je code alleen bestaat uit blokken die al geprocessede info eruit yeeten.
 
 
-= **_minder spaghetticode._**
+> = **_minder spaghetticode._**
 
-= **_minder 'onopvallende invloeden op andere stukken code'._**
+> = **_minder 'onopvallende invloeden op andere stukken code'._**
 
-= **_minder bugs._**
+> = **_minder bugs._**
 
 # In a Nutshell
 ## Currying
