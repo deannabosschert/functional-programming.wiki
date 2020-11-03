@@ -209,6 +209,15 @@ module.exports = function pointToComma(data, variable) {
 ## Schoenmaat
 Ook hier heb ik de punten (.) vervangen door komma's (,)
 ‌
+```js
+const CleanSizes = require('../lib/clean-sizes.js')
+
+// export de async functie, die wacht dan weer to CleanSizes is uitgevoerd, return dan de door die functie gereturnde waarde
+module.exports = async () => {
+  return shoeSizes = await CleanSizes('shoeSize')
+}
+```
+
 ## Politieke voorkeur
 * Het antwoord '/' weggehaald  
 * De volledige namen vervangen door hun afkortingen zoals op deze lijst aangeduid  
