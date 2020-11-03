@@ -77,6 +77,53 @@ const add42 = makeAdder(42)
 Console.log(add42(4))
 ```
 
+## Higher-order functions
+Dit is een functional pattern waarbij je een een functie als variabele gebruikt (en ook direct kan returnen).
+Als je bijv over een array heen mapt en daar een transformatie op loslaat, hoef je niet eerst iets te doen als
+
+```js
+function removeWhitespace(data, variable) {
+  const getrimdeVariabele = data.map((item) => {
+    const trimmed = item[variabele].trim()
+    return {[variable]: trimmed}
+  })
+  return getrimdeVariabele
+}
+
+```
+
+maar kun je dat gewoon als volgt doen:
+
+```js
+function removeWhitespace(data, variable) {
+  return data.map((item) => {
+    return {[variable]: item[variable].trim()}
+  })
+}
+
+```
+
+## Immutability
+Eigenlijk wil je niet continu de originele databron/input aanpassen, maar een nieuwe gemuteerde output geven.
+Als ik bijv een array met objecten heb:
+```js
+const people = [
+{
+ naam: "Jan",
+ mood: "boos"
+},
+{
+ naam: "Nadie",
+ mood: "blij"
+},
+{
+ naam: "Levi",
+ mood: "sad"
+}
+]
+```
+en daaraan de leeftijd wil toevoegen, dan wil ik niet die specifieke array editten. Ik wil dan de array gewoon aanroepen, deze modificeren door leeftijd te adden en vervolgens die array met naam+leeftijd+mood als nieuwe array hebben.
+
 ## Interesting takes
 >  Vanaf nu heten IIFE’s dog’s balls
 >
@@ -93,7 +140,12 @@ Schrijf eerst je filter;
 • Reduce de output naar de browser als whateverweergave     
 
 # Hoe heb ik dit toegepast?
-Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.     
+_(en wat zou ik nog kunnen refactoren)_     
+Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.  
+De data wordt per kolom middels promise chaining in 1 file gedaan om zo alles goed gescheiden te houden.
+   
 Momenteel geef ik wel twee variabelen mee; de input, en bijbehorende variabele/columnnaam. Dit kan ik tackelen door de columnnaam gewoon in de data te verwerken/de naam daaruit te halen. Heb ik alleen geen tijd meer voor gehad, en is niet extreem vuil als ik het laat zoals het is.
 
+Verder ben ik in _iedere_ functie eerst over de data aan het mappen; da's echt totaal niet functional en zou ik waarschijnlijk op kunnen lossen door in het begin van m'n promise chain te loopen en daarin door te gaan. Ook kan ik meer met arrowfunctions werken zodat ik niet continu `returnreturnreturn` gooi.
+ 
 Ik ben/was wel van plan om alles verder door te refactoren waarbij ik oa dat fix, en uitkom op de filterfuncties van maar 1 input, en da's aangegeven in de code.
