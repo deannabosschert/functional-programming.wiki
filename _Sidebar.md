@@ -16,7 +16,8 @@
 
 
 ## &#9881;&#128221; Documentatie
-* [Functional Programming Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
+* [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
+* [Functional patterns](https://github.com/deannabosschert/functional-programming/wiki/Functional-patterns)
 
 ## 🖊️  Notes
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
