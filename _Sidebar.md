@@ -17,7 +17,7 @@
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
-* [Functional Patterns](https://github.com/deannabosschert/functional-programming/wiki/Functional-Patterns)
+* [Techstack](https://github.com/deannabosschert/functional-programming/wiki/Techstack)
 
 ## 🖊️  Notes
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
