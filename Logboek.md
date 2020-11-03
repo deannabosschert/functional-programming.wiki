@@ -115,3 +115,6 @@ functies geadd aan wiki
 * Layout gefixt van vorige pr
 * Wat issues weggewerkt
 * bar chart gemaakt met d3 (vizhub)
+* nog ff twee columns geadd en gestyled voor de funz
+
+## Woensdag
