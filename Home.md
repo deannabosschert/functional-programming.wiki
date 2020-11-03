@@ -18,7 +18,7 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
-* [Functional Patterns](https://github.com/deannabosschert/functional-programming/wiki/Functional-patterns)
+* [Techstack](https://github.com/deannabosschert/functional-programming/wiki/Techstack)
 
 ## 🖊️ Notes
 * [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege)
