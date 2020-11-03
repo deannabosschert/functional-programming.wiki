@@ -164,6 +164,47 @@ module.exports = function toUpperCase(lowercase) { // convert all values to uppe
 ‌
 ## Slaapkamer
 Hier heb ik de punten (.) vervangen door komma's (,).
+
+### Importeren naar 11ty
+```js
+const CleanSizes = require('../lib/clean-sizes.js')
+const RenderSizes = require('../lib/render-sizes.js')
+
+module.exports = async () => {
+  return eyesizes = await CleanSizes('bedroomSize')
+  .then(data => RenderSizes(data, 'bedroomSize'))
+}
+
+```
+
+### Cleaning
+```js
+const questionnaire = require('../_data/Survey_Information_Design_clean-parsed.js')
+const getData = require('./filters/get-data.js')
+const removeWhitespace = require('./filters/remove-whitespace.js')
+const pointToComma = require('./filters/point-to-comma.js')
+
+module.exports = async (variable) => {
+  try {
+    return cleanColors = await getData(questionnaire, variable) // wait for data
+      .then(data => removeWhitespace(data, variable)) // remove whitespace
+      .then(data => pointToComma(data, variable))
+  } catch (err) {
+    console.error(err)
+  }
+}
+
+```
+
+### Punten vervangen door komma's
+```js
+module.exports = function pointToComma(data, variable) {
+  return data.map((item) => {
+    return {[variable]: item[variable].replace(/\./gi, ',')}
+  })
+}
+
+```
 ‌
 ## Schoenmaat
 Ook hier heb ik de punten (.) vervangen door komma's (,)
