@@ -209,14 +209,40 @@ module.exports = function pointToComma(data, variable) {
 ## Schoenmaat
 Ook hier heb ik de punten (.) vervangen door komma's (,)
 ‌
+### Exporteren voor 11ty 
 ```js
 const CleanSizes = require('../lib/clean-sizes.js')
 
-// export de async functie, die wacht dan weer to CleanSizes is uitgevoerd, return dan de door die functie gereturnde waarde
 module.exports = async () => {
   return shoeSizes = await CleanSizes('shoeSize')
 }
 ```
+
+### Cleaning
+```js
+const questionnaire = require('../_data/Survey_Information_Design_clean-parsed.js')
+const getData = require('./filters/get-data.js')
+const removeWhitespace = require('./filters/remove-whitespace.js')
+const pointToComma = require('./filters/point-to-comma.js')
+
+module.exports = async (variable) => {
+  try {
+    return cleanColors = await getData(questionnaire, variable) // wait for data
+      .then(data => removeWhitespace(data, variable)) // remove whitespace
+      .then(data => pointToComma(data, variable))
+  } catch (err) {
+    console.error(err)
+  }
+}
+```
+
+### Punten vervangen door komma's
+```js
+module.exports = function pointToComma(data, variable) {
+  return data.map((item) => {
+    return {[variable]: item[variable].replace(/\./gi, ',')}
+  })
+}
 
 ## Politieke voorkeur
 * Het antwoord '/' weggehaald  
