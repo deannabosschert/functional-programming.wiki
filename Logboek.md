@@ -108,4 +108,10 @@ Hele dag in video calls gezeten met eerstejaars
 wel standup gehost
 alle functies functional gemaakt
 nog een column geadd voor surveydatacleaning
+functies geadd aan wiki
 
+
+## Dinsdag
+* Layout gefixt van vorige pr
+* Wat issues weggewerkt
+* bar chart gemaakt met d3 (vizhub)
