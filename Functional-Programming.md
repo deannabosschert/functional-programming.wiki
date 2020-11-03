@@ -8,17 +8,17 @@ TL;DR: je houdt je variabelen binnen de functies, cluttered daarmee niet de glob
 
 = **_minder bugs._**
 
-# Notes- Introductie Functional Programming
-### Currying
+# In a Nutshell
+## Currying
 Het deels invullen van een formule zodat je ‘m later volledig kan invullen (—> re-usable)     
 - Bij declareren variabele: unbound     
 - Bij gebruiken variabele (invullen): bound.     
 
-### Object-oriented programming     
+## Object-oriented programming     
 Was top om zo met meerdere programmeurs samen te kunnen werken aan een programma.     
 Werd alleen steeds minder efficient naarmate de applicatie groter wordt.     
 
-**Functional** daarentegen:     
+## **Functional** daarentegen:     
 • Bugproof     
 • Geautomatiseerd testen     
 • Maakt gebruik van recursie     
@@ -42,7 +42,7 @@ Werd alleen steeds minder efficient naarmate de applicatie groter wordt.
 
 ### Wat mag wel?     
 • Anonieme functies (middels arrowfunctions)     
-• Functies hebben maximaal 1 argumente nmaximaal 1 returnwaarde(~argumentarray:return arguments) (unary function)
+• Functies hebben maximaal 1 argument en maximaal 1 returnwaarde(~argumentarray:return arguments) (unary function)
 • Oneliners
 
 ```js
@@ -78,9 +78,13 @@ Console.log(add42(4))
 ```
 
 ## Interesting takes
->     Vanaf heten IIFE’s dog’s balls
+>  Vanaf nu heten IIFE’s dog’s balls
 >
 > —> runt 1 keer, valt daarna weg en valt niet meer te manipuleren
+> - J. Sturkenboom
+
+> "Gooi anders ook eens Object.freeze om je functie heen en zie waar je fout zit."
+
 
 Elk programma dat je schrijft is niet meer dan .map, .filter en .reduce     
 Schrijf eerst je filter;     
@@ -88,6 +92,8 @@ Schrijf eerst je filter;
 • Map de achtergebleven gegevens naar een html-representatie     
 • Reduce de output naar de browser als whateverweergave     
 
-> "Gooi anders ook eens Object.freeze om je functie heen en zie waar je fout zit."
+# Hoe heb ik dit toegepast?
+Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.     
+Momenteel geef ik wel twee variabelen mee; de input, en bijbehorende variabele/columnnaam. Dit kan ik tackelen door de columnnaam gewoon in de data te verwerken/de naam daaruit te halen. Heb ik alleen geen tijd meer voor gehad, en is niet extreem vuil als ik het laat zoals het is.
 
-
+Ik ben/was wel van plan om alles verder door te refactoren waarbij ik oa dat fix, en uitkom op de filterfuncties van maar 1 input, en da's aangegeven in de code.
