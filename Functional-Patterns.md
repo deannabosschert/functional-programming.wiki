@@ -1,1 +1,0 @@
-check oa https://github.com/cmda-tt/course-20-21/tree/master/examples/functional-patterns voor inspi
