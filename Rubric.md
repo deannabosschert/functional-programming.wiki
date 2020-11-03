@@ -53,7 +53,7 @@ Alles moet vooral gewoon nog even binnen d3 geladen worden.
 - ❓ Data is rendered with d3
 - ❓ Interpreting the representation is easier that interpreting the data itself
 
-### ✅ 5-6
+### 5-6 ✅
 - Functional patterns are used to clean and transform data.	
 
 ### 7-8
@@ -67,53 +67,53 @@ Alles moet vooral gewoon nog even binnen d3 geladen worden.
 ***
 
 # ✅ Understanding
-Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n structuur easily understood is, moeten jullie zelf maar kijken :)
+Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n structuur easily understood is en m'n keuzes okay zijn geweest, moeten jullie zelf maar kijken :)
 
-### ✅ 1-2	
+### 1-2 ✅	
 - There is substantial own code
 - The student can explain the code that exists	
 
-### ✅ 3-4
+### 3-4 ✅
 - The student can explain some parts of their code
 - The student can explain how some parts works together
 - The student can explain some technical choices	
 
-### ✅ 5-6
+### 5-6 ✅
 - The student can explain every part of their code
 - The student can explain how everything works together
 - The student can explain why patterns are used instead of alternatives
 - The project is structured logically
 	
-### ❓✅  7-8
+### 7-8 ✅❓ 
 - The project is complex but can easily be understood
 - Alternatives to patterns covered in class was used that were great choices	
 
-### ❓ 9-10
+### 9-10 ❓
 - 🤓 The student deeply understands functional programming and can create their own functional code flows
 
 ***
 
 # ✅ Quality
 
-### ✅ 1-2	
+### 1-2	✅ 
 - The project is handed in on time
 - The project is working
 - The project is documented
 - The project is on GitHub	
 
-### ✅ 3-4
+### 3-4 ✅ 
 - Code style is consistent
 - Code and project are partially documented	
 
-### ✅ 5-6
+### 5-6  ✅ 
 - Code adheres to standards
 - Docs cover what the project is and does	
 	
-### ❓✅  7-8
+### 7-8 ❓✅
 - Code quality is good and enforced
 - Docs are useful and professional	
 
-### ❓ 9-10
+### 9-10 ❓
 - 📚 Code and docs both read like great books
 
 ***
@@ -121,10 +121,10 @@ Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n s
 # 〽️ Process
 Hiervoor moet ik m'n logboek nalopen, netjes maken en de techstack uitschrijven (en m'n keuzes/iteraties hierin)
 
-### ✅ 1-2	
+### 1-2	✅ 
 - Process is partially documented in the wiki	
 
-### ✅ 3-4
+### 3-4 ✅
 - Process is properly documented
 
 ### 5-6
@@ -136,7 +136,7 @@ Hiervoor moet ik m'n logboek nalopen, netjes maken en de techstack uitschrijven 
 - 〽️ Significant progress or iterations are demonstrated
 - ❌ Client is happy with the work	
 
-### ❌ 9-10
+### 9-10  ❌ 
 - 💪 What you did this course is amazing; Teachers and client are in awe of your progress
 
 ***
