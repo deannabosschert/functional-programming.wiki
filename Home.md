@@ -17,7 +17,9 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 
 ## &#9881;&#128221; Documentatie
-* [Functional Programming Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-VS-Object-Oriented-programming)
+* [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
+* [Functional Patterns](https://github.com/deannabosschert/functional-programming/wiki/Functional-patterns)
+
 ## 🖊️ Notes
 * [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege)
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
