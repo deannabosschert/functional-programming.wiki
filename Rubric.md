@@ -6,16 +6,30 @@
   <summary><strong>Table of Contents</strong></summary>
 
 <!-- toc -->
-## Leerdoelen
-- ### [〽️ Application of subject matter	](#---leerdoel-1)
-    + [Onderwerp 1](#onderwerp-1)
-    + [Onderwerp 2](#onderwerp-2)
-- ### [〽️ Leerdoel 2](#---leerdoel-2)
-    + [Onderwerp 1](#onderwerp-1-1)
-    + [Onderwerp 2](#onderwerp-2-1)
-- ### [〽️ Leerdoel 3](#---leerdoel-3)
-    + [Onderwerp 1](#onderwerp-1-2)
-    + [Onderwerp 2](#onderwerp-2-2)
+- #### [〽️ Application of subject matter](#---application-of-subject-matter)
+    + [1-2 〽️](#1-2)
+    + [3-4 〽️](#3-4)
+    + [5-6 ✅](#5-6--)
+    + [7-8 ❓](#7-8)
+    + [9-10 ❓](#9-10)
+- #### [✅ Understanding](#--understanding)
+    + [1-2 ✅](#1-2--)
+    + [3-4 ✅](#3-4--)
+    + [5-6 ✅](#5-6---1)
+    + [7-8 ✅❓](#7-8---)
+    + [9-10 ❓](#9-10--)
+- #### [✅ Quality](#--quality)
+    + [1-2 ✅](#1-2---1)
+    + [3-4 ✅](#3-4---1)
+    + [5-6  ✅](#5-6---)
+    + [7-8 ❓✅](#7-8---)
+    + [9-10 ❓](#9-10---1)
+- #### [〽️ Process](#---process)
+    + [1-2 ✅](#1-2---2)
+    + [3-4 ✅](#3-4---2)
+    + [5-6 〽️](#5-6)
+    + [7-8 〽️](#7-8-1)
+    + [9-10  ❌](#9-10---)
 
 <!-- tocstop -->
 
@@ -49,9 +63,9 @@ Alles moet vooral gewoon nog even binnen d3 geladen worden.
 - ❓ Data is loaded with d3
 - ❓ There is a representation of data	
 
-### 3-4
-- ❓ Data is rendered with d3
-- ❓ Interpreting the representation is easier that interpreting the data itself
+### 3-4 ❓
+- Data is rendered with d3
+- Interpreting the representation is easier that interpreting the data itself
 
 ### 5-6 ✅
 - Functional patterns are used to clean and transform data.	
@@ -60,8 +74,8 @@ Alles moet vooral gewoon nog even binnen d3 geladen worden.
 - ❓ Representation and use of d3 go beyond an example. 
 - ✅ Code is set up in a modular way and has no unexpected side effects
 
-### 9-10
-- ❓😱 The way the student applies subject matter is more advanced than what they were taught in class; let’s switch places
+### 9-10 ❓
+- 😱 The way the student applies subject matter is more advanced than what they were taught in class; let’s switch places
 
 	
 ***
