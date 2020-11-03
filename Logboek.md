@@ -116,5 +116,6 @@ functies geadd aan wiki
 * Wat issues weggewerkt
 * bar chart gemaakt met d3 (vizhub)
 * nog ff twee columns geadd en gestyled voor de funz
+* functional patterns && programming uitleg aan wiki geadd
 
 ## Woensdag
