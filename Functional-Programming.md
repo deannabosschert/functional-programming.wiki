@@ -137,7 +137,9 @@ Elk programma dat je schrijft is niet meer dan .map, .filter en .reduce
 Schrijf eerst je filter;     
 • Filter bijv wachtwoorden eruit     
 • Map de achtergebleven gegevens naar een html-representatie     
-• Reduce de output naar de browser als whateverweergave     
+• Reduce de output naar de browser als whateverweergave  
+
+Je kunt beter lege items niet zomaar eruit jassen, maar opvullen (- Danny)   
 
 # Hoe heb ik dit toegepast?
 _(en wat zou ik nog kunnen refactoren)_     
