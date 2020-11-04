@@ -122,5 +122,7 @@ project board geüpdated, aan de variable-issue gezeten
 * Issues uitgeschreven
 * Workflow-pagina gemaakt
 * Stukje geschreven over functional programming
+* Stukje bij evaluatie geschreven
+* Readme aangevuld & opgeschoond
 
 ## Woensdag
