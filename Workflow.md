@@ -32,6 +32,24 @@ Commits probeer ik te doen volgens [deze guidelines](https://gist.github.com/bri
 Mostly betekent dat dat ik alles in tegenwoordige tijd doe, en ervoor zet waar het over gaat (`feat:`, `refactor:`, `fix:` etc.).    
 'Commit early, commit often.' --> ik probeer zo veel mogelijk single-purpose commits te doen, en zo veel mogelijk. Is ook leuk voor je graph. Is minder leuk als je commits van je backupaccount niet meegeteld worden in je graph.
 
+# Code conventions
+Hoort dit hier onder workflow? Ik vind van wel.
+
+**Naming** van files heb ik als volgt onderverdeeld:
+Codefiles (js, html etc): `kebab-case`
+Bestanden met content/data, zoals een image of json-bestand: `snake_case`
+Functies en variabelen: `camelCase`
+'Grote'/exportfuncties: `PascalCase`
+
+**SCSS** heb ik verdeeld onder:
+* CSS Reset
+* Variables
+* Typography
+* Layout
+* Index (om ze te bundelen)
+
+Daarbinnen houd ik de structuur/volgorde volgens SMACCS aan; eerst de base, dan
+
 # 👍🏽 Best practices
 Dit is een klassiekertje qua zelf samengestelde guidelines en heb ik al eens eerder gedeeld in repo's maar het blijft worth sharing:
 
