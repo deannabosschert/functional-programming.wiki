@@ -126,3 +126,9 @@ project board geüpdated, aan de variable-issue gezeten
 * Readme aangevuld & opgeschoond
 
 ## Woensdag
+* Pagina van d3js uitgewerkt/uitgeschreven
+* Illustraties daarbij gemaakt
+* Colleges gevolgd
+* Issue met icloud opgelost
+* Refactoring betreft file names
+* 💤 's ingehaald
