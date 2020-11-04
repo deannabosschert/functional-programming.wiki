@@ -290,9 +290,29 @@ Welke datapunten denk je nodig te gaan hebben uit de datasets?
 Ik heb wat voorbeelden toegevoegd.
 
 
+## [Peer Review 8](https://github.com/deannabosschert/functional-programming/issues/10): Jelmer
+### Concepting (onderzoeksvraag)
+#### 📁 Part of repo: Readme
 
+#### Begrijp je de onderzoeksvraag die in de Readme staat?   
+Zeker! Duidelijk geformuleerd.👍
 
-### Onderzoeksvraag 4: Jelmer
-#### Issue
+#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
+
+- Zijn er bepaalde plekken/parkeer plaatsen waar het heel druk is geworden door het coronavirus? (bijv. bij supermarkten omdat mensen als een gek gingen hamsteren)🅿️
+
+- Zijn er parkeerplekken die nu belemmerd worden omdat er een coronateststraat op staat?⛔
+
+- Hoeveel effort doen parkeerbeheerders om ervoor te zorgen dat bepaalde maatregelen worden nageleefd?😰
+
+#### 📈 Recommendation
+#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
+- [RIVM covid-19 dataset](https://data.rivm.nl/covid-19/)       
+- [Bronnen voor datasets over covid-19](https://www.databronnencovid19.nl/)       
+
+**Geen data, maar misschien wel handige bronnen**
+- [https://www.verkeersnet.nl/parkeren/35060/extra-coronaregels-leiden-niet-tot-minder-parkeertransacties/](https://www.verkeersnet.nl/parkeren/35060/extra-coronaregels-leiden-niet-tot-minder-parkeertransacties/)       
+- [https://www.verkeersnet.nl/parkeren/35241/parkeren-in-coronatijd-zo-regel-je-het-goed-als-beheerder/](https://www.verkeersnet.nl/parkeren/35241/parkeren-in-coronatijd-zo-regel-je-het-goed-als-beheerder/)       
+
 ### Oplossing
-_hoe heb ik deze issue opgelost?_
+Ik heb de bronnen bekeken en m'n waardering vergeten uit te spreken; ik heb de subvragen meegenomen in mijn concept!
