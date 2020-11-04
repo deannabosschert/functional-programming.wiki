@@ -88,4 +88,5 @@ h2 {
 ```
 
 ## Evaluatie
-Het ging veel sneller dan verwacht voor mijn doen en vond het wel een leuke opdracht. Ik prefereer het gebruik van SVG's sowieso boven PNG's, maar een export vanuit Illustrator gebruiken ipv zelf typen zal voor complexere illustraties nog steeds veel sneller gaan. Al is dit minder van toepassing op datavisualisaties natuurlijk.
+Het ging veel sneller dan verwacht voor mijn doen en vond het wel een leuke opdracht.    
+Ik prefereer het gebruik van SVG's sowieso boven PNG's, maar een export vanuit Illustrator gebruiken ipv zelf typen zal voor complexere illustraties nog steeds veel sneller gaan. Al is dit minder van toepassing op datavisualisaties natuurlijk.
