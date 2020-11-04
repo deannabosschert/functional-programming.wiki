@@ -113,9 +113,16 @@ functies geadd aan wiki
 
 ## Dinsdag
 * Layout gefixt van vorige pr
+* zekkie reviewed
 * Wat issues weggewerkt
 * bar chart gemaakt met d3 (vizhub)
 * nog ff twee columns geadd en gestyled voor de funz
+* Rubric-pagina gemaakt en geadd aan de wiki
+* Rubric-issue template gemaakt
 * functional patterns && programming uitleg aan wiki geadd
+* Tech stack geadd aan wiki
+* Issues uitgeschreven
+* Workflow-pagina gemaakt
+* Stukje geschreven over functional programming
 
 ## Woensdag
