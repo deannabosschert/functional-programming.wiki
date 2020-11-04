@@ -35,20 +35,22 @@ Mostly betekent dat dat ik alles in tegenwoordige tijd doe, en ervoor zet waar h
 # Code conventions
 Hoort dit hier onder workflow? Ik vind van wel.
 
-**Naming** van files heb ik als volgt onderverdeeld:
-Codefiles (js, html etc): `kebab-case`
-Bestanden met content/data, zoals een image of json-bestand: `snake_case`
-Functies en variabelen: `camelCase`
-'Grote'/exportfuncties: `PascalCase`
+### Filenames
+De naming van de files heb ik als volgt onderverdeeld:      
+* Codefiles (js, html etc): `kebab-case`       
+* Bestanden met content/data, zoals een image of json-bestand: `snake_case`      
+* Functies en variabelen: `camelCase`      
+* 'Grote'/exportfuncties: `PascalCase`      
 
-**SCSS** heb ik verdeeld onder:
-* CSS Reset
-* Variables
-* Typography
-* Layout
-* Index (om ze te bundelen)
+### SCSS
+Heb ik verdeeld onder de modules:      
+* CSS Reset      
+* Variables      
+* Typography      
+* Layout      
+* Index (om ze te bundelen)      
 
-Daarbinnen houd ik de structuur/volgorde volgens SMACCS aan; eerst de base, dan
+Daarbinnen houd ik de structuur/volgorde volgens SMACCS aan; eerst de 'Base' bestaande uit de elementselectoren, dan de 'Layout' bestaande uit de class-selectors, dan de specifiekere zaken zoals een backToTop-button, dan 'Animations' voor het geval ik wat bewegend moois weergeef op m'n webpagina.
 
 # 👍🏽 Best practices
 Dit is een klassiekertje qua zelf samengestelde guidelines en heb ik al eens eerder gedeeld in repo's maar het blijft worth sharing:
