@@ -2,13 +2,13 @@
 
 ## &#128203; Project
 * [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
+* [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
 
 
 ## &#128467; Logboek
 * [Logboek](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
-* [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 
 ## 🧹 Data cleaning
 * [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
