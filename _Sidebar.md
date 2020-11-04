@@ -21,7 +21,7 @@
 * [Techstack](https://github.com/deannabosschert/functional-programming/wiki/Techstack)
 
 ## 🖊️  Notes
-* [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
+* [SVG-exercise](https://github.com/deannabosschert/functional-programming/wiki/SVG-exercise)
 * [Cleverfranke & Bert Spaan gastcollege](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege)
 * [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
 
