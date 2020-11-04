@@ -221,22 +221,75 @@ Code examples
 📈Recommendation     
 Could you link to code examples?     
 
-#### Oplossing     
+### Oplossing     
 Ik heb alle code examples toegevoegd aan m'n wiki.     
 
-### [Peer Review 4](https://github.com/deannabosschert/functional-programming/issues/13): Zekkie
-#### Coding     
-📁 Part of repo     
+## [Peer Review 4](https://github.com/deannabosschert/functional-programming/issues/13): Zekkie
+### Coding     
+#### 📁 Part of repo     
 clean-eyecolor.js     
      
-🖊️ Issue itself     
+#### 🖊️ Issue itself     
 Async/await     
 
-📈Recommendation     
+#### 📈Recommendation     
 since .map() doesn't return a Promise, you shouldn't be using [await]          (https://github.com/deannabosschert/functional-programming/blob/a9b74c4d47eb8cc1e7f5b14e711238847b3c6733/src/lib/clean-eyecolor.js#L6) here     
 
 #### Oplossing
 Ik heb _await_ weggehaald.     
+
+## [Peer Review 5](https://github.com/deannabosschert/functional-programming/issues/14): Zekkie
+### Coding     
+#### 📁 Part of repo     
+clean-eyecolor.js     
+     
+#### 🖊️ Issue itself     
+`functional-programming/src/lib/clean-eyecolor.js`
+`Line 18 in a9b74c4`
+
+```js
+return eyeColors = questionnaire.map(person => ({ 
+```
+
+#### 📈Recommendation     
+You could write the the code like
+```js
+function getEyeColors(questionnaire) {
+  return questionnaire.map(person => ({
+    eyeColor: person.oogKleur
+  }))
+}
+```
+
+### Oplossing
+Ik heb het advies opgevolgd.
+
+
+## [Peer Review 6](https://github.com/deannabosschert/functional-programming/issues/15): Zekkie
+### Documentation     
+#### 📁 Part of repo     
+Wiki
+     
+#### 🖊️ Issue itself     
+No JSON formatting example
+
+#### 📈Recommendation     
+You've described the contents of a datum, but you could also add an example of a datum from the survey data in JSON format.
+
+### Oplossing
+Ik heb wat voorbeelden toegevoegd.
+
+
+## [Peer Review 7](https://github.com/deannabosschert/functional-programming/issues/8): Zekkie
+### Concepting     
+#### Datapunten
+Welke datapunten denk je nodig te gaan hebben uit de datasets?
+
+### Oplossing
+Ik heb wat voorbeelden toegevoegd.
+
+
+
 
 ### Onderzoeksvraag 4: Jelmer
 #### Issue
