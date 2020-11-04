@@ -1,8 +1,9 @@
 In deze wiki kun je het volgende vinden:
 
 ## &#128203; Project
-Mijn concept voor dit project beschreven en uitgewerkt. Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten en zij bij mij.
+Mijn concept voor dit project beschreven en uitgewerkt, evenals mijn werkwijze. Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten en zij bij mij.
 * [Concept](https://github.com/deannabosschert/functional-programming-2021/wiki/Concept)
+* [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
 
