@@ -9,7 +9,7 @@ Mijn concept voor dit project beschreven en uitgewerkt, evenals mijn werkwijze. 
 
 ## &#128467; Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
-* [Week 1+2 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
+* [Week 1+2+3 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## 🧹 Data cleaning
 * [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
@@ -27,6 +27,6 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
 
 ## &#128200; Evaluatie
-Hoe zijn deze twee projectweken verlopen?
+Hoe zijn deze projectweken verlopen?
 * [Evaluatie](https://github.com/deannabosschert/functional-programming/wiki/Evaluatie)
 * [Rubric](https://github.com/deannabosschert/functional-programming/wiki/Rubric)
