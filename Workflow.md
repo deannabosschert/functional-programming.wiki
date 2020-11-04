@@ -14,3 +14,14 @@ Ik doe bijvoorbeeld het liefst documentatietaken achter elkaar, of codeertaken a
 
 ### Milestones
 Deze assignment bestond uit een deel 'werken met enquêtedata', en een deel 'werken met conceptdata'. Ik heb dan ook aparte milestones aangemaakt hiervoor zodat ik eerst het een zou afmaken voor ik aan het ander begin.
+
+## Branches
+Voor het adden van features maak ik een aparte branch aan met `feat/` , en als ik specifiek voor refactoren ga maak ik een branch aan met `refactor/`. Readme-updates of het uploaden van images voor de wiki/readme doe ik ook gewoon op de main branch.
+Daarover gesproken; ik heb m'n main branch _trunk_ genoemd nadat ik aangekaart zag worden dat _master branch_ best wel een rukbenaming is gezien de history met die benaming; kleine moeite om 'm dan te hernoemen. En zeg nou zelf: als je met _branches_ werkt, is het toch sowieso logischer dat ze van een _trunk_ afkomen?
+
+## Pull Requests
+De branches merge ik met m'n main branch middels een pull request; normaal gesproken zou Netlify dan ook gelijk moeten checken of ik dan niet iets breek maar ik heb Netlify niet de goede build-commands doorgegeven dus vandaar dat je nu allemaal kruisjes ziet. Momenteel deploy ik toc via Github Pages dus maakt niet zo veel uit verder.
+
+## Commits
+Commits probeer ik te doen volgens [deze guidelines](https://gist.github.com/brianclements/841ea7bffdb01346392c).
+Mostly betekent dat dat ik alles in tegenwoordige tijd doe, en ervoor zet waar het over gaat (`feat:`, `refactor:`, `fix:` etc.)
