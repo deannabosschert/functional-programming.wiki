@@ -8,6 +8,7 @@
 
 ## &#128467; Logboek
 * [Logboek](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
+* [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 
 ## 🧹 Data cleaning
 * [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
