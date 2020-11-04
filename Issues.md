@@ -189,54 +189,54 @@ Any more comments? Drop them below  👇🏼
 "Zijn er aannames die je hebt die je wellicht kan tegen komen in de datasets die jij gaat gebruiken?"
 
 #### Oplossing
-Ik heb toen mijn aannames toegevoegd aan de [readme](https://github.com/deannabosschert/functional-programming).
+Ik heb toen mijn aannames toegevoegd aan de [readme](https://github.com/deannabosschert/functional-programming).     
 
-### [Onderzoeksvraag 2](https://github.com/deannabosschert/functional-programming/issues/9): Zekkie
-#### Begrijp je de onderzoeksvraag die in de Readme staat?
-Ja!
+### [Peer Review 2](https://github.com/deannabosschert/functional-programming/issues/9): Zekkie
+#### Begrijp je de onderzoeksvraag die in de Readme staat?     
+Ja!     
 
-#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?
-* Hoe ver liggen de corona teststraten van elkaar af.
-* Wat is de gemiddelde capaciteit van een teststraat.
-* Van hoelaat tot hoelaat is een teststraat open.
+#### Welke (sub)vragen roept deze onderzoeksvraag bij je op?     
+* Hoe ver liggen de corona teststraten van elkaar af.     
+* Wat is de gemiddelde capaciteit van een teststraat.     
+* Van hoelaat tot hoelaat is een teststraat open.     
 
 📈 Recommendation
-#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?
-[Geolocatie parkeer gebieden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
+#### Welke data zou ik nog meer zou kunnen gebruiken bij deze vraag?     
+[Geolocatie parkeer gebieden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)     
 
 #### Oplossing
-Ik wachtte nog even tot ik wist of er überhaupt een dataset met de locaties van de coronateststraten beschikbaar is, anders kon ik de vragen die daarmee te maken hebben misschien beter laten vallen
+Ik wachtte nog even tot ik wist of er überhaupt een dataset met de locaties van de coronateststraten beschikbaar is, anders kon ik de vragen die daarmee te maken hebben misschien beter laten vallen     
 
-Verder heb ik de dataset-suggestie toegevoegd aan de lijst met resources.
+Verder heb ik de dataset-suggestie toegevoegd aan de lijst met resources.     
 
 
 ### [Peer Review 3](https://github.com/deannabosschert/functional-programming/issues/12): Zekkie
 #### Documentation
-📁 Part of repo
-[wiki](https://github.com/deannabosschert/functional-programming/wiki)
+📁 Part of repo     
+[wiki](https://github.com/deannabosschert/functional-programming/wiki)     
 
-🖊️ Issue itself
-Code examples
+🖊️ Issue itself    
+Code examples      
 
-📈Recommendation
-Could you link to code examples?
+📈Recommendation     
+Could you link to code examples?     
 
-#### Oplossing
-Ik heb alle code examples toegevoegd aan m'n wiki.
+#### Oplossing     
+Ik heb alle code examples toegevoegd aan m'n wiki.     
 
 ### [Peer Review 4](https://github.com/deannabosschert/functional-programming/issues/13): Zekkie
-#### Coding
-📁 Part of repo
-clean-eyecolor.js
+#### Coding     
+📁 Part of repo     
+clean-eyecolor.js     
+     
+🖊️ Issue itself     
+Async/await     
 
-🖊️ Issue itself
-Async/await
-
-📈Recommendation
-since .map() doesn't return a Promise, you shouldn't be using [await](https://github.com/deannabosschert/functional-programming/blob/a9b74c4d47eb8cc1e7f5b14e711238847b3c6733/src/lib/clean-eyecolor.js#L6) here
+📈Recommendation     
+since .map() doesn't return a Promise, you shouldn't be using [await]          (https://github.com/deannabosschert/functional-programming/blob/a9b74c4d47eb8cc1e7f5b14e711238847b3c6733/src/lib/clean-eyecolor.js#L6) here     
 
 #### Oplossing
-Ik heb _await_ weggehaald.
+Ik heb _await_ weggehaald.     
 
 ### Onderzoeksvraag 4: Jelmer
 #### Issue
