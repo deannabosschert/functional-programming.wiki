@@ -15,6 +15,7 @@ Vragen:
 * Beide soorten weergeven? Of alleen een landelijke kaart met de plaatsen waarin conflicterende parkeergelegenheden aanwezig zijn
 * Combineren met iets als een pie chart en andere charts voor het aantonen van de verhouding; in een soort storytelling-verhaal?
 ![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/pie_chart_avondklok.png)
+![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/waffle_chart.png)
 
 
 # Parkeerplaatsen bezet door thuiswerkers
