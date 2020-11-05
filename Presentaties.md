@@ -92,4 +92,7 @@ simpele vormen zijn vaak beter dan ingewikkelder; de kijker moet het wel snappen
 - Streef altijd naar eenvoud       
 - Alles in een verhaaltje vertellen is juist heel fijn, in ieder geval in plaats van een giga visualisatie       
 - Soms moet je gewoonweg mensen erdoorheen praten en verschillende grafieken laten zien        
-- Hierdoor kun je de verhouding oorzaak-gevolg ook wat beter laten zien       
+- Hierdoor kun je de verhouding oorzaak-gevolg ook wat beter laten zien  
+
+#### Uit de sheet
+Algemene feedback: wat een diverse groep mooie projecten! Ik heb vandaag een heleboel hele verschillende visualisaties en onderzoeksprojecten gezien, zou de helft hiervan nóóit zelf bedacht hebben, maar dat is dus de kracht van een groep. Ben erg benieuwd naar de finale versies!     
