@@ -2,7 +2,7 @@
 Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking tot parkeergelegenheden?    
 
 # Avondklok
-**Welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
+**Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
 **Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq    
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
 **Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt?)    
