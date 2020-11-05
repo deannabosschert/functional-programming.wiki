@@ -15,7 +15,25 @@
 **Aanname:** er is een verschil in parkeergedrag zichtbaar; mensen parkeren ergens voor langere tijd ipv voor korte periodes aaneen    
 **Schets:** kaart, en gantt/instance chart per situatie om de verschillen in parkeergedrag te tonen?
 
-> Voor onderstaande invalshoeken heb ik (nog) geen data; er is een lijntje uitgegooid om een dataset te verkrijgen waarin de testpunten staan, maar dit is nog in afwachting. Indien deze beschikbaar worden gesteld lijkt het mij tof om te switchen naar één van deze invalshoeken.
+
+
+
+
+
+
+
+
+
+***
+
+
+***
+
+
+***
+
+> :warning: Voor onderstaande invalshoeken heb ik (nog) geen data; er is een lijntje uitgegooid om een dataset te verkrijgen waarin de testpunten staan, maar dit is nog in afwachting. Indien deze beschikbaar worden gesteld lijkt het mij tof om te switchen naar één van deze invalshoeken.
+
 
 # Parkeergelegenheid Coronateststraten
 **Is er in de buurt van Coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?**    
