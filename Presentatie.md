@@ -3,7 +3,7 @@ Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking
 
 # Avondklok
 **Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
-**Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq    
+**Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq , en mogelijke avondklok-tijden zelf uitgeschreven in een json-file  
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
 **Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)    
 
@@ -18,7 +18,7 @@ Vragen:
 
 
 # Parkeerplaatsen bezet door thuiswerkers
-**Zijn er parkeerplekken die momenteel bezet worden gehouden doordat ze thuiswerken, terwijl ze normaal vrij zijn voor bijv winkelend bezoek van de stad?**     
+**Zijn er parkeerplekken die momenteel bezet worden gehouden doordat men thuiswerkt, terwijl ze normaal vrij zijn voor bijv winkelend bezoek van de stad?**     
 **Dataset:** pre-corona parkeerdata en huidige parkeerdata in stadscentra?    
 **Aanname:** er is een verschil in parkeergedrag zichtbaar; mensen parkeren ergens voor langere tijd ipv voor korte periodes aaneen    
 **Schets:** kaart, en gantt/instance chart per situatie om de verschillen in parkeergedrag te tonen?
