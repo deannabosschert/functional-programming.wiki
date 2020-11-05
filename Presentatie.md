@@ -5,7 +5,7 @@ Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking
 **Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
 **Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq , en mogelijke avondklok-tijden zelf uitgeschreven in een json-file  
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
-**Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)    
+**Viz:** kaart, en nog wat visualisaties in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)  , of hierarchic chart voor verhouding met 'niet-conflicterend'.  
 
 ![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/kaart_avondklok.png)
 
@@ -20,9 +20,9 @@ Vragen:
 
 # Parkeerplaatsen bezet door thuiswerkers
 **Zijn er parkeerplekken die momenteel bezet worden gehouden doordat men thuiswerkt, terwijl ze normaal vrij zijn voor bijv winkelend bezoek van de stad?**     
-**Dataset:** pre-corona parkeerdata en huidige parkeerdata in stadscentra?    
+**Dataset:** pre-corona parkeerdata en huidige parkeerdata in stadscentra.
 **Aanname:** er is een verschil in parkeergedrag zichtbaar; mensen parkeren ergens voor langere tijd ipv voor korte periodes aaneen    
-**Schets:** kaart, en gantt/instance chart per situatie om de verschillen in parkeergedrag te tonen?
+**Viz:** kaart, en gantt/instance chart per situatie om de verschillen in parkeergedrag te tonen.
 
 
 
@@ -52,7 +52,7 @@ Vragen:
 * Drukte bij Coronateststraten  
 
 **Aanname:** een aantal zullen niet genoeg parkeergelegenheid hebben    
-**Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven    
+**Viz:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven    
 
 # Misgelopen parkeerkosten
 **Wat zouden de misgelopen parkeerkosten zijn bij de Coronateststraten?**      
@@ -63,4 +63,4 @@ Hoe hoog is het bedrag aan misgelopen parkeerkosten, wanneer je het vergelijkt m
 * Coronateststraten    
 
 **Aanname:** er zal wel een verlies zichbaar zijn, tenzij er bij velen niet duidelijk is     aangegeven dat je geen parkeergeld hoeft te betalen en er dan dus juist wél parkeerkaartjes worden gekocht   
-**Schets:** line graph, en kaart (bubble map) met de gebieden met grootste verliezen worden aangeduid?    
+**Viz:** line graph, en kaart (bubble map) met de gebieden met grootste verliezen worden aangeduid?    
