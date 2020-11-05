@@ -132,3 +132,12 @@ project board geüpdated, aan de variable-issue gezeten
 * Issue met icloud opgelost
 * Refactoring betreft file names
 * 💤 's ingehaald
+
+## Donderdag
+* 9:00-9:30 beoordelingen isga doen
+* 9:30-10:00 standup
+* 10:30-13:00 meer beoordelingen
+* 1300-1400 psych
+* 1400-1500 voorbereiding presentaties
++- om 1555 presenteren
+* 's avonds aan fp verder
