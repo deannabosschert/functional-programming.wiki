@@ -5,8 +5,15 @@ Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking
 **Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
 **Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq    
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
-**Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt?)    
+**Schets:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)    
 
+![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/kaart_avondklok.png)
+
+Interactive kaart; zoom-able per provincie/stad en tooltips als je een parkeerplaats selecteert.
+Vragen:
+* Labels in de legenda
+* Beide soorten weergeven? Of alleen een landelijke kaart met de plaatsen waarin conflicterende parkeergelegenheden aanwezig zijn
+* Combineren met iets als een pie chart voor het aantonen van de verhouding; in een soort storytelling-verhaal?
 
 
 # Parkeerplaatsen bezet door thuiswerkers
