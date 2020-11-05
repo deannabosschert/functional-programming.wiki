@@ -1,5 +1,5 @@
-## 🅿️ Parkeergelegenheden in Coronatijd
-**Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking tot parkeergelegenheden?**    
+### 🅿️ Parkeergelegenheden in Coronatijd
+Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking tot parkeergelegenheden?    
 
 # Avondklok
 **Welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
