@@ -79,7 +79,9 @@ Hoe hoog is het bedrag aan misgelopen parkeerkosten, wanneer je het vergelijkt m
 - * Stap 2: waar liggen die dan?       
 - Bij coronateststraten; maak goed onderscheid tussen teststraten die drive-through zijn, en die walk-in zijn.         
 - De vraag van de avondklok combineren met die van de teststraten (aangezien er met filtering van de niet-drivethroughstraten waarschijnlijk niet geweldig veel data overblijft) is aan te raden       
-- Kan ook wel makkelijk aangezien het hetzelfde overkoepelende onderwerp heeft en het dus prima in een verhaaltje achter elkaar past.    
+- Kan ook wel makkelijk aangezien het hetzelfde overkoepelende onderwerp heeft en het dus prima in een verhaaltje achter elkaar past.  
+- Misgelopen parkeerkosten is niet heel interessant om te behandelen
+- Thuiswerkdrukte wordt waarschijnlijk lastig qua datasets
 
 ## Uit de sheet       
 goede journalistieke vragen. Bij teststraten alleen niet naar drive-trough kijken. Analyseer openingstijden ivm avondklok. Probeer te analyseren en maak meer grafieken       
