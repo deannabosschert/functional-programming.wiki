@@ -5,7 +5,7 @@
 * [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
-* [Presentatie](https://github.com/deannabosschert/functional-programming/wiki/Presentatie)
+* [Presentaties](https://github.com/deannabosschert/functional-programming/wiki/Presentaties)
 
 
 ## &#128467; Logboek
