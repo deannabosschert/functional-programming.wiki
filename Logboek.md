@@ -139,5 +139,6 @@ project board geüpdated, aan de variable-issue gezeten
 * 10:30-13:00 meer beoordelingen
 * 1300-1400 psych
 * 1400-1500 voorbereiding presentaties
-+- om 1555 presenteren
-* 's avonds aan fp verder
+--> alles op een nieuwe wiki-page gezet om zo focus te behouden op waar ik feedback op had willen hebben
+rond 17:10 klaar met alle presentaties
+hierna feedback verder uitgeschreven en de wiki page aangevuld/afgemaakt
