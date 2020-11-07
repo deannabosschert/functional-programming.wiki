@@ -2,11 +2,11 @@
 > Onderstaand is wat ik getoond hebt met de presentatie; dit is een samenvatting van m'n invalshoeken zodat ik niet te veel clutter zou tonen
 
 
-### 🅿️ Parkeergelegenheden in Coronatijd
+### 🅿️ Parkeergelegenheden in coronatijd
 Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking tot parkeergelegenheden?    
 
 ## Avondklok
-**Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een Corona-avondklok wordt ingevoerd?**    
+**Zijn er parkeerplaatsen die qua tijdsframe een probleem zouden kunnen vormen indien er een corona-avondklok wordt ingevoerd?**    
 **Dataset:** https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq , en mogelijke avondklok-tijden zelf uitgeschreven in een json-file  
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
 **Viz:** kaart, en nog wat visualisaties in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)  , of hierarchic chart voor verhouding met 'niet-conflicterend'.  
@@ -47,23 +47,23 @@ Vragen:
 > :warning: Voor onderstaande invalshoeken heb ik (nog) geen data; er is een lijntje uitgegooid om een dataset te verkrijgen waarin de testpunten staan, maar dit is nog in afwachting. Indien deze beschikbaar worden gesteld lijkt het mij tof om te switchen naar één van deze invalshoeken.
 
 
-## Parkeergelegenheid Coronateststraten
-**Is er in de buurt van Coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?**           
+## Parkeergelegenheid coronateststraten
+**Is er in de buurt van coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?**           
 **Datasets:**           
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s             
-* Coronateststraten           
-* Drukte bij Coronateststraten         
+* coronateststraten           
+* Drukte bij coronateststraten         
 
 **Aanname:** een aantal zullen niet genoeg parkeergelegenheid hebben    
 **Viz:** kaart, en nog een visualisatie in de vorm van een bar chart om de aantallen aan te geven    
        
 ## Misgelopen parkeerkosten
-**Wat zouden de misgelopen parkeerkosten zijn bij de Coronateststraten?**             
+**Wat zouden de misgelopen parkeerkosten zijn bij de coronateststraten?**             
 _Indien je je moet laten testen, mag je op de nabijgelegen parkeerplaats gratis parkeren voor de tijd dat je in de rij staat voor de test.   
 Hoe hoog is het bedrag aan misgelopen parkeerkosten, wanneer je het vergelijkt met de winsten op die plek pre-corona?_           
 **Datasets:**    
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg.          
-* Coronateststraten           
+* coronateststraten           
 
 **Aanname:** er zal wel een verlies zichbaar zijn, tenzij er bij velen niet duidelijk is     aangegeven dat je geen parkeergeld hoeft te betalen en er dan dus juist wél parkeerkaartjes worden gekocht   
 **Viz:** line graph, en kaart (bubble map) met de gebieden met grootste verliezen worden aangeduid?    
