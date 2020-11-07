@@ -1,0 +1,76 @@
+### Data Cleaning van de RDW-datasets
+# Stap 1: Data ophalen
+Ik ben begonnen met het maken van een connectie met de API met wat willekeurige data; dit lukte prima!
+Daarna ben ik een analyse gaan maken van de te gebruiken datapunten. Ze staat uitgebreid omschreven in de wiki en readme, maar hier anders nog even een samenvatting. 
+
+<details>
+  <summary></strong> (click to expand)</summary>
+
+## Deelvraag 1: avondklok
+**Welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een corona-avondklok wordt ingevoerd?**    
+
+### Datasets
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq         
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7   
+
+
+#### Datapunten/kolommen
+* **AreaManagerId** (api: areamanagerid) - Identificatiecode van de gebiedsbeheerder of parkeerexploitant.            
+* **DayTimeFrame** (api: daytimeframe) - Naam van een bepaalde dag voor een gebiedsbeheerder. Dit zijn de weekdagen maandag tot en met zondag, en de namen van de speciale dagen.    
+* **StartTimeTimeFrame** (api: starttimetimeframe) - Datum en tijd van het begin van een periode waarop een bepaald tijdvak geldig is.          
+* **EndTimeTimeFrame** (api: endtimetimeframe) - Tijdstip (uumm) waarop het tijdvak eindigt. Voor aansluitende tijdvakken is de EndTimeTimeFrame van het eerste tijdvak gelijk aan StartTimeTimeFrame van het tweede. 
+* **EndDateTimeFrame** (api: enddatetimeframe) - Datum en tijd van het einde van een periode waarin een bepaald tijdvak geldig is.    
+
+* **MaxDurationRight** (api: maxdurationright) - De maximale tijdsduur waarvoor in een gebied dat valt onder de betreffende regeling, in dit betreffende tijdvak een recht kan worden verworven (minuten).
+* **MinParkingInterruption** (api: minparkinginterruption) - De minimale tijdsduur in minuten tussen twee rechten in hetzelfde gebied voor hetzelfde voertuig die geldt bij dit TimeFrame.    
+
+Eventueel bruikbaar:  
+
+* **ClaimRightPossible** (api: claimrightispossible) - Indicatie of het mogelijk is binnen dit TimeFrame een recht te verwerven of niet. J: in dit tijdvak is het wel mogelijk rechten te verwerven, N: in dit tijdvak is het niet mogelijk rechten te verwerven.
+* **FareCalculationCode** (api: farecalculationcode) - Verwijzing naar het tarief, indien voor een recht in een tijdvak een tarief verschuldigd is. Kan alleen van toepassing zijn als ClaimRightPossible = J
+
+
+Sidenote: filter alle area's eruit die eerder dan vandaag, eindigen. Als het goed is houd ik dan 29.452 entries over.
+
+
+## Deelvraag 2: parkeergelegenheid coronateststraten
+**Is er in de buurt van coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?**    
+
+### Datasets
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s  voor capaciteit
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7 voor areadata
+* Coronateststraten; locaties      
+* Drukte bij coronateststraten?  
+
+### Datapunten/kolommen
+#### Parkeerplaatsen: dataset 1 (capaciteit) 
+* **AreaID** (api: areaid)- Identificatiecode van een parkeergebied of - faciliteit.               
+* **Capacity** (api: capacity)- Het aantal parkeerplaatsen in een parkeergebied of –faciliteit.
+
+Eventueel bruikbaar:
+      
+* **ChargingPointCapacity** (api: chargingpointcapicity) - Het aantal plaatsen binnen een parkeergebied of –faciliteit dat is voorzien van een oplaadpunt voor elektrische voertuigen.            
+* **DisabledAccess** (api: disabledaccess)- Indicator die aangeeft aangeeft of een parkeerterrein toegankelijk is voor personen die afhankelijk zijn van een rolstoel. J = Ja, toegankelijkheid met een rolstoel. N = Nee, geen toegankelijkheid met een rolstoel.
+
+
+Sidenote:
+Deze entry is niet meer geldig/bruikbaar anyways, aan de einddatum te zien. Verder vallen alle entries wel gewoon onder het 'nu'.   
+![screenshot of unusable data point](https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/fda3BHvUadRq1Pr1ftteY3E2s5YqGliNlWUxjkVt.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201107%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201107T150311Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=6bbfa58cd4c1b5aa8fb6da1a10528ccaeeb905f8a57c0cb87d4c380474ce4ba6)
+
+#### Parkeerplaatsen: dataset 2 (locaties)   
+* **AreaId** (api: areaid)- Identificatiecode van een parkeergebied of - faciliteit.
+* **GeoDataAsText** (api: areageometryastext) - Geometrie van een parkeergebied of -faciliteit, in coördinatenstelsel WGS84 (EPSG: 4326)
+
+Sidenote: filter alle area's eruit die eerder dan either vandaag of 24 augustus 2020 eindigen. Zijn ongeveer ofwel 350 ofwel precies 465 entries. fun fact: de ingebouwde filterfunctie van RDW lijkt dit niet helemaal lekker te verwerken als ik ga voor 'toon alleen entries ná 07-11-2020'.
+
+#### Locaties coronateststraten     
+_GGD,Adres,provincie,lng,lat_         
+* **GGD**       
+* **Adres**       
+* **Provincie**       
+* **Longitude**       
+* **Latitude**    
+
+</details>
+
+# Stap 2: Data filteren
