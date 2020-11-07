@@ -13,9 +13,13 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Week 1+2+3 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## 🧹 Data cleaning
+### 📋 Surveydata
 * [Data-exploratie](https://github.com/deannabosschert/functional-programming/wiki/Data-exploratie)
 * [Data-filtering](https://github.com/deannabosschert/functional-programming/wiki/Data-filtering)
-* [Data-cleaning](https://github.com/deannabosschert/functional-programming-2021/wiki/Data-opschonen)
+* [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-opschonen)
+
+### 🚗 🦠 RDW-data
+* [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-cleaning)
 
 
 ## &#9881;&#128221; Documentatie
@@ -27,7 +31,7 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [SVG exercise](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise)
 * [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
 
-## &#128200; Evaluatie
+## 📈  Evaluatie
 Hoe zijn deze projectweken verlopen?
 * [Evaluatie](https://github.com/deannabosschert/functional-programming/wiki/Evaluatie)
 * [Rubric](https://github.com/deannabosschert/functional-programming/wiki/Rubric)
