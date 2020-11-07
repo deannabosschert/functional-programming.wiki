@@ -142,3 +142,15 @@ project board geüpdated, aan de variable-issue gezeten
 --> alles op een nieuwe wiki-page gezet om zo focus te behouden op waar ik feedback op had willen hebben
 rond 17:10 klaar met alle presentaties
 hierna feedback verder uitgeschreven en de wiki page aangevuld/afgemaakt
+
+## Vrijdag
+Kickoff 's ochtends gevolgd
+Call over frontend 1
+Wat nakijken
+Hele dag thuis schoonmaken (weer eens wat anders dan alleen data)
+
+## Zaterdag
+Bugfix voor github pages; permalinks deden whack (nu nog steeds maar valt te overzien)
+Mail gestuurd over de dataset
+Dataset ontvangen, wiki en readme een update gegeven
+Verder met datasets
