@@ -1,4 +1,4 @@
-# Auto’s in de stad
+### Auto’s in de stad
 
 # Onderwerp: corona en parkeergelegenheid
 ## Brainstorm
@@ -65,7 +65,7 @@ Hoe hoog is het bedrag aan misgelopen parkeerkosten, wanneer je het vergelijkt m
 
 ***
 
-## Onderwerp: Milieuzones
+# Onderwerp: Milieuzones
 ### Brainstorm
 Iets met 'waar mag ik allemaal parkeren met m'n diesel'?   
 Wat zijn de zones waarin je nog mag parkeren?
