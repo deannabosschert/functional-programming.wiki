@@ -139,6 +139,8 @@ Schrijf eerst je filter;
 • Map de achtergebleven gegevens naar een html-representatie     
 • Reduce de output naar de browser als whateverweergave  
 
+Deze is mooi: https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d
+
 Je kunt beter lege items niet zomaar eruit jassen, maar opvullen (- Danny)   
 
 # Hoe heb ik dit toegepast?
