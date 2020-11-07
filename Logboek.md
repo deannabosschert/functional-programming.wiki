@@ -127,9 +127,9 @@ project board geüpdated, aan de variable-issue gezeten
 
 ## Woensdag
 * Pagina van d3js uitgewerkt/uitgeschreven
-* Illustraties daarbij gemaakt
+* Illustraties daarbij gemaakt en toegevoegd aan de wiki
 * Colleges gevolgd
-* Issue met icloud opgelost
+* Issue met icloud opgelost (soortvan)
 * Refactoring betreft file names
 * 💤 's ingehaald
 
@@ -153,4 +153,6 @@ Hele dag thuis schoonmaken (weer eens wat anders dan alleen data)
 Bugfix voor github pages; permalinks deden whack (nu nog steeds maar valt te overzien)
 Mail gestuurd over de dataset
 Dataset ontvangen, wiki en readme een update gegeven
+Datapunten uitgeschreven
+concept-wiki aangevuld en readme ook
 Verder met datasets
