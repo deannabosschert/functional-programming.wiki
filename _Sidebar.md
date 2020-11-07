@@ -1,6 +1,6 @@
-## [&#127968; Home](https://github.com/deannabosschert/functional-programming/wiki)
+# [&#127968; Home](https://github.com/deannabosschert/functional-programming/wiki)
 
-## &#128203; Project
+# &#128203; Project
 * [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
 * [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
@@ -8,7 +8,7 @@
 * [Presentaties](https://github.com/deannabosschert/functional-programming/wiki/Presentaties)
 
 
-## &#128467; Logboek
+# &#128467; Logboek
 * [Logboek](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## 🧹 Data cleaning
