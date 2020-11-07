@@ -81,4 +81,11 @@ Nadat alles ~werkt zal ik de data natuurlijk met de api ophalen als json.
 
 Nu nog ophalen met d3.
 
+update: volgens mij kan je dat dus niet serverside doen looolll vandaar die errors, flashbacks naar vorig jaar
+kan dat dan denkik net zo goed gewoon linken in m'n htmlfile for now
+
+idee: data ophalen, cleanen, filteren etc serverside
+
+Renderen van de graphs dan client side met js en d3
+
 # Stap 2: Data filteren
