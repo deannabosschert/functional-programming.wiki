@@ -73,4 +73,12 @@ _GGD,Adres,provincie,lng,lat_
 
 </details>
 
+ Ik heb voor de developmentfase eerst de datasets gedownload als .csv en geconvert naar json met https://csvjson.com/csv2json zodat ik niet mezelf op dag 1 al zou limiten.   
+
+  <img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/VW55GPCzAbPrKTV9qZygCdtKpSEs9KOJFOraBDwE.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201107%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201107T170728Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=77e969570f2305f108051bff9664437c6368b751f244b38a5673340db0bba989" alt="screenshot of my dataset-files" style="display: inline-block;" height="200" width="300">  
+   
+Nadat alles ~werkt zal ik de data natuurlijk met de api ophalen als json.
+
+Nu nog ophalen met d3.
+
 # Stap 2: Data filteren
