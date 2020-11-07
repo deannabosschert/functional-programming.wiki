@@ -1,15 +1,15 @@
 # Auto’s in de stad
 
-# Onderwerp: Corona en parkeergelegenheid
+# Onderwerp: corona en parkeergelegenheid
 ## Brainstorm
 **Onderzoeksvraag**: welke parkeerplaatsen zouden qua tijdsframe een probleem kunnen vormen indien er een Corona-avondklok wordt ingevoerd?
 Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq
 
 Stel zo veel mogelijk onderzoeksvragen op mbt tijdsframes!     
-**Onderzoeksvraag**: is er in de buurt van Coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?
+**Onderzoeksvraag**: is er in de buurt van coronateststraten, genoeg parkeergelegenheid voor wie moet wachten op zijn/haar test?
 Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
-**Onderzoeksvraag**: wat zouden de misgelopen parkeerkosten zijn bij de Coronateststraten?
+**Onderzoeksvraag**: wat zouden de misgelopen parkeerkosten zijn bij de coronateststraten?
 Dataset: https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg
 
 > Conceptvragen zijn hieronder uitgewerkt; zodra de app 'klaar' is zal ik hier onder 'concept' van begin tot eind beschrijven wat de gebruiker specifiek op mijn site kan doen en wat dus uiteindelijk m'n keuzes zijn geweest. Zal ook in het Engels uitgeschreven worden in de readme.
