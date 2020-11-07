@@ -11,15 +11,14 @@ Welke bijkomende problemen zijn ontstaan met de komst van corona, met betrekking
 **Aanname:** een aantal plaatsen zullen gemarkeerd worden als 'twijfelachtig' of ontoegankelijk voor mensen uit niet-vitale beroepen     
 **Viz:** kaart, en nog wat visualisaties in de vorm van een bar chart om de aantallen aan te geven (of time instance/gantt)  , of hierarchic chart voor verhouding met 'niet-conflicterend'.  
 
-![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/kaart_avondklok.png)
+<img src="https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/kaart_avondklok.png" alt="sketch of a datavisualization with a map" width="700" height="300">
 
 Interactive kaart; zoom-able per provincie/stad en tooltips als je een parkeerplaats selecteert.
 Vragen:
 * Labels in de legenda
 * Beide soorten weergeven? Of alleen een landelijke kaart met de plaatsen waarin conflicterende parkeergelegenheden aanwezig zijn
 * Combineren met iets als een pie chart en andere charts voor het aantonen van de verhouding; in een soort storytelling-verhaal?
-![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/pie_chart_avondklok.png)
-![](https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/waffle_chart.png)
+<img src="https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/pie_chart_avondklok.png" alt="sketch of a pie chart" style="display: inline-block;"  width="500" height="250"><img src="https://github.com/deannabosschert/functional-programming/blob/trunk/assets/img/waffle_chart.png" alt="sketch of a waffle chart" style="display: inline-block" width="500" height="250">
 
 
 ## Parkeerplaatsen bezet door thuiswerkers
