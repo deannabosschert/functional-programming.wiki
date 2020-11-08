@@ -13,8 +13,8 @@ Daarna ben ik een analyse gaan maken van de te gebruiken datapunten. Ze staat ui
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq         
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7   
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GELDIGHEIDSUITBREIDING/8ff3-rxrk evt voor onderscheid bewonersparkeerplaatsen en betaald parkeren
-* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7 parkeertijden!
-* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg deze heeft de openingstijden, maar je kan vaak wel nog uitrijden. Is vooral nuttig indien er parking spots zijn met alleen tijden binnen de avondklok.
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7 exit possible all day: 109 zijn niet all day uitrijden
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-TOEGANG/edv8-qiyg deze heeft de openingstijden, maar je kan vaak wel nog uitrijden. Is vooral nuttig indien er parking spots zijn met alleen tijden binnen de avondklok (oftewel; kunnen ze uberhaupt gebruikt worden door mensen in niet-vitale beroepen?)
 
 
 #### Datapunten/kolommen
@@ -92,8 +92,16 @@ Gezeik met icloud, mn .env file is verdwenen (????) en nieuwe manier voor fetche
 Ik wilde beginnen met de coronateststraten-deelvraag maar het is zo ongelooflijk frustrerend dat er NET NIET GENOEG data van is lol dus ik moet alsnog alle ggd's langs om te checken of ze drivethrough zijn of niet, rip. eerst maar de andere deelvraag doen dan.
 enfin.
 
-Wat ik nu eerst ga doen, is de data ophalen van de tijdvakken.
-
-
+Wat ik nu eerst ga doen, is de data ophalen voor vraag 1.
 
 okay, wat ik moet doen; eerst alle niet-geldige meuk bij alles eruit filteren en dan alle overeenkomende areaid's, combineren.
+
+
+jk: haal https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7 op en filter alles met ExitPossibleAllDay=0 eruit (api: exitpossibleallday) (Indicator die aangeeft of uitrijden de hele dag mogelijk is bij een parkeergebied, -garage of -terrein.)
+
+komen er 109 uit . 
+```bash
+Retrieved 1441 records.
+Retrieved 109 records.
+
+```
