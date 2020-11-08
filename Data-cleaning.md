@@ -12,6 +12,7 @@ Daarna ben ik een analyse gaan maken van de te gebruiken datapunten. Ze staat ui
 ### Datasets
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq         
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7   
+* https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GELDIGHEIDSUITBREIDING/8ff3-rxrk evt voor onderscheid bewonersparkeerplaatsen en betaald parkeren
 
 
 #### Datapunten/kolommen
