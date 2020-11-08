@@ -86,4 +86,8 @@ Update: volgens mij kan je dat dus niet serverside doen looolll vandaar de error
 Gezeik met icloud, mn .env file is verdwenen (????) en nieuwe manier voor fetchen aanmaken. Eentje voor data via api ophalen, laten werken en uitcommenten. Daarna ophalen via local file.
 
 # Stap 2: Data filteren
+Ik wilde beginnen met de coronateststraten-deelvraag maar het is zo ongelooflijk frustrerend dat er NET NIET GENOEG data van is lol dus ik moet alsnog alle ggd's langs om te checken of ze drivethrough zijn of niet, rip. eerst maar de andere deelvraag doen dan.
+enfin.
+
+Wat ik nu eerst ga doen, is de data ophalen van de tijdvakken.
 
