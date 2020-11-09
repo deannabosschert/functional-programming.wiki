@@ -7,15 +7,15 @@ Lijstje van wat ik heb gedaan qua data cleaning.
   * [HEX code van de ogen](#hex-code-van-de-ogen)
   * [Slaapkamer](#slaapkamer)
   * [Schoenmaat](#schoenmaat)
-  * [Politieke voorkeur](#politieke-voorkeur)
-  * [CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)
-  * [Bijbaan‌](#bijbaan-)
-  * [Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)
-  * [Wat wil je later worden](#wat-wil-je-later-worden)
-  * [Geluksgetal](#geluksgetal)
-  * [Lievelingsmerk](#lievelingsmerk)
+  * ~ [Politieke voorkeur](#politieke-voorkeur)~
+  * ~ [CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)~
+  * ~ [Bijbaan‌](#bijbaan-)~
+  * ~ [Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)~
+  * ~ [Wat wil je later worden](#wat-wil-je-later-worden)~
+  * ~ [Geluksgetal](#geluksgetal)~
+  * ~ [Lievelingsmerk](#lievelingsmerk)~
   * [Lievelingskleur in HEX](#lievelingskleur-in-hex)
-  * [Social Media](#social-media)
+  * ~ [Social Media](#social-media)~
 
 
 # Algemeen
@@ -209,7 +209,7 @@ module.exports = function pointToComma(data, variable) {
 ## Schoenmaat
 Ook hier heb ik de punten (.) vervangen door komma's (,)
 ‌
-### Exporteren voor 11ty 
+### Exporteren voor 11ty
 ```js
 const CleanSizes = require('../lib/clean-sizes.js')
 
@@ -245,6 +245,7 @@ module.exports = function pointToComma(data, variable) {
 }
 
 ## Politieke voorkeur
+Wat ik gecleaned zou hebben:                
 * Het antwoord '/' weggehaald  
 * De volledige namen vervangen door hun afkortingen zoals op deze lijst aangeduid  
 * Alles wat op 'ben er niet zo mee bezig' neerkomt, vervangen door 'Niet zo mee bezig'.  
@@ -259,13 +260,15 @@ Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maa
 1. Forum voor Democratie  
 2. De BurgerBeweging (19 kieskringen)  
 ‌
-## CMD-voorkeuren (2 kolommen
+## CMD-voorkeuren (2 kolommen)
+Wat ik gecleaned zou hebben:                
 * Bij het antwoord 'anders', data vervangen door het antwoord dat in de volgende vraag gegeven is  
 * Antwoorden als 'x' of '-' of 'nvt' eruit gehaald  
 * Overeenkomende/dubbele antwoorden eruit gehaald  
 * "Tech" met Frontend op 1 hoop gegooid, tenzij anders aangegeven (backend bijv wel apart benoemd)  
 
 ## Bijbaan‌
+Wat ik gecleaned zou hebben:                
 * Lege velden of iets dat op 'nee' neerkomt, vervangen door 'Nee'  
 * '0' ook vervangen door 'Nee'.  
 * 'Ja' aan het begin van de zin verwijderen zodat alleen de titel van de baan overblijft  
@@ -275,6 +278,7 @@ Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maa
 * 'Winkelbediende' vervangen door 'winkelmedewerker'  
 ‌
 ## Waarom voor tech/visual gekozen
+Wat ik gecleaned zou hebben:                
 * Alles met 'beide', aangepast naar 'Beide'  
 * Grammaticale fouten of spelfouten verbeterd  
 * Iets met 'Interessant' = 'Interessant'  
@@ -282,7 +286,7 @@ Voor zover ik weet is de nummering van de kandidatenlijsten nog niet bekend, maa
 * Beknopte zinnen van gemaakt  
 
 ## Wat wil je later worden
-Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de cleaning voor nu:
+Wat ik gecleaned zou hebben:                
 ‌
 * '?'. 'geen idee' of iets in die trant, veranderen in 'Weet ik nog niet'  
 * 'Frontend Developer'-varianten veranderen naar 'Frontend Developer'  
@@ -290,9 +294,12 @@ Hier kan ik sowieso nog wat mee in de categorie 'onzinantwoorden' maar dit is de
 * 'Webdesign' naar 'Web Designer'  
 
 ## Geluksgetal
+Wat ik gecleaned zou hebben:                
 * '00 naar 0  
 
 ## Lievelingsmerk
+Wat ik gecleaned zou hebben:                
+
 * Alles met 'geen' naar 'Geen'  
 * Hoofdletters  
 * 'h&m divided' naar 'H&M'  
@@ -446,5 +453,6 @@ module.exports = function toUpperCase(data, variable) { // convert all values to
 ‌
 
 ## Social Media
+Wat ik gecleaned zou hebben:                
 * 'Anders' uit antwoord verwijderd    
 * '6300 minuten per dag' naar '630 minuten per dag' veranderd aangezien er maar 1440 minuten in een dag zitten  
