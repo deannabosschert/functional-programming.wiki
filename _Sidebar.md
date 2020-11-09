@@ -9,7 +9,7 @@
 
 
 ## &#128467; Logboek
-* [Logboek](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
+* [Procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## 🧹 Data cleaning
 ### 📋 Surveydata
