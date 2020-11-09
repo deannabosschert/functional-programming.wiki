@@ -13,14 +13,14 @@ Zoals je ziet houd ik van emojis en gifjes; dat houdt de toon wat luchtiger en m
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
 ## TL;DR
-Specificeer je hoofdvraag (--> + deelvragen) zodat je niet from the start al een overload aan variabelen gebruikt. 
+Specificeer je hoofdvraag (--> + deelvragen) zodat je niet from the start al een overload aan variabelen gebruikt.
 M'n persoonlijke advies is om ofwel te kiezen tussen _easiest_ of _cheapest_, ofwel je deelvragen een stuk minder complex te maken met minder variabelen
 
-## Issue ✨ 
+## Issue ✨
 Je hebt momenteel het volgende als onderzoeksvraag:
 
 > What is the easiest and cheapest way to park in the city throughout the Netherlands?
-> 
+>
 > Met de deelvragen:
 > - What payment methods are out there?
 > - Are parking spots with a bigger capacity more expensive?
@@ -36,9 +36,9 @@ Mss kun je het formuleren naar **_the best way to park,_** waardoor je de deelvr
 Ik denk dat je vooral moet specificeren; ik zie bij bijv
 
 > "Where is the cheapest parking spot for your car?
-> This depends on how wide and high the car is. I assume that how wider and higher your car is, how harder it is to find a parking spot that is cheap." 
+> This depends on how wide and high the car is. I assume that how wider and higher your car is, how harder it is to find a parking spot that is cheap."
 
-dat er alweer een hoop extra variabelen bijkomen. 
+dat er alweer een hoop extra variabelen bijkomen.
 Hele toffe deelvraag, maar je hebt bij deze alleen al, de data nodig van locaties, tarieven, inrijhoogte, een input van de gebruiker (afmetingen eigen auto), etc. Da's ook best wel wat datasets, en dan zit je nog maar op 1 deelvraag. Da's dus al eigenlijk een onderzoeksvraag op zichzelf.
 
 Na specificatie kun je ook al je grafiekschetsen maken op basis van je aanname
@@ -56,9 +56,9 @@ Je hebt momenteel het volgende als onderzoeksvraag:
 > How many parkingmeters got added trough a year within a certain city?
 
 Ik denk dat je hierin nog wat diepgang mist; maak het iets interessanter/dynamischer door een vergelijking te maken/ een relationele vraag op te stellen. Iets waarmee je gekke bevindingen kan doen als je naar je uiteindelijke visualisatie kijkt.
-Zijn er bijvoorbeeld plaatsen waar ze extreem veel meters hebben weggehaald, maar ook extreem veel hebben toegevoegd? 
+Zijn er bijvoorbeeld plaatsen waar ze extreem veel meters hebben weggehaald, maar ook extreem veel hebben toegevoegd?
 
-Of trek de hoeveelheid parkeerplaatsen, beschikbaarheid of bezoekersaantallen erbij; 
+Of trek de hoeveelheid parkeerplaatsen, beschikbaarheid of bezoekersaantallen erbij;
 * Zijn er gigantisch veel parkeerplaatsen bijgekomen, maar juist minder meters (dus: moet je in deze plaatsen, wss langer lopen naar je parkeermeter?)
 * Wordt er ergens minder geparkeerd maar heeft de gemeente alsnog besloten meer meters neer te zetten
 * Was een parkeergelegenheid drukbezocht, is er daarna een meter neergezet en is de parkeergelegenheid vervolgens een stuk minder bezocht?
@@ -76,7 +76,7 @@ Ik denk dat als je gaat voor "**4 variabelen** aanhouden", dat voldoende is.
 
   [Link to issue](https://github.com/lamartm/functional-programming/issues/3tweeissue-731569285)
 
-## Feedback ✨ 
+## Feedback ✨
 Zou je de datasets willen linken? Is makkelijker feedback geven als je als reviewer snel zelf kan kijken naar de te gebruiken dataset
 Dat kan als volgt met markdown: `[dit is de tekst die verschijnt](dit is het linkje)`, ziet er dan zo uit: [dit is de tekst die verschijnt](http://google.nl/)
 
@@ -213,7 +213,7 @@ Hiervoor heb ik een issue ingeschoten bij Zekkie.
   <summary><strong>Ingeschoten issue (click to expand)</summary>
 
   # 📈 [Rubric](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
-![screenshot of rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/docs/assets/img/rubric.png)
+![screenshot of rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
 
 I've used the legenda below to assign your grading to the criteria.
 
@@ -237,11 +237,11 @@ If you fix your live link I can check all of the below! :)
 - 〽️ Data is loaded with d3
 - ❓ There is a representation of data
 
-#### 3-4 
+#### 3-4
 - 〽️ Data is rendered with d3
 - 〽️ Interpreting the representation is easier that interpreting the data itself
 
-#### 5-6 
+#### 5-6
 - ✅ Functional patterns are used to clean and transform data.
 
 #### 7-8
@@ -257,7 +257,7 @@ If you fix your live link I can check all of the below! :)
 ## ✅ Understanding
 Ik geloof wel dat je het allemaal snapt haha, all good! :)
 
-#### 1-2 
+#### 1-2
 - ✅ There is substantial own code
 - ✅ The student can explain the code that exists
 
@@ -272,7 +272,7 @@ Ik geloof wel dat je het allemaal snapt haha, all good! :)
 - ✅ The student can explain why patterns are used instead of alternatives
 - ✅ The project is structured logically
 
-#### 7-8 
+#### 7-8
 - ❓The project is complex but can easily be understood
 - ❓ Alternatives to patterns covered in class was used that were great choices
 
@@ -285,13 +285,13 @@ Ik geloof wel dat je het allemaal snapt haha, all good! :)
 Ik mis een live link; is het [deze](https://zekkieb.github.io/functional-programming/)?
 Verder kun je nog een boel unused code weghalen en de readme vullen met info over je project, technical guidelines etc.
 
-#### 1-2	
+#### 1-2
 - ✅ The project is handed in on time
 - ❓ The project is working
 - ✅ The project is documented
 - ✅ The project is on GitHub
 
-#### 3-4 
+#### 3-4
 - 〽️Code style is consistent
 - ✅ Code and project are partially documented
 
@@ -303,7 +303,7 @@ Verder kun je nog een boel unused code weghalen en de readme vullen met info ove
 - ✅ Code quality is good and enforced
 - ❌ Docs are useful and professional
 
-#### 9-10 
+#### 9-10
 - ❓📚 Code and docs both read like great books
 
 ***
@@ -312,7 +312,7 @@ Verder kun je nog een boel unused code weghalen en de readme vullen met info ove
 Je moet echt even je proces coveren in de wiki; er ontbreekt nog veel aan.
 Client's review kunnen we donderdag pas zien.
 
-#### 1-2	
+#### 1-2
 - ✅ Process is partially documented in the wiki
 
 #### 3-4
