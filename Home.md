@@ -1,8 +1,9 @@
 In deze wiki kun je het volgende vinden:
 
 ## &#128203; Project
-Mijn concept voor dit project beschreven en uitgewerkt, evenals mijn werkwijze. Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten en zij bij mij.
-* [Concept](https://github.com/deannabosschert/functional-programming-2021/wiki/Concept)
+Mijn concept voor dit project heb ik beschreven en uitgewerkt in de wiki van frontend data.
+In deze wiki heb ik mijn werkwijze uitgeschreven en uitgelegd  Ook heb ik een aantal peer reviews gedaan, waarvoor ik issues heb ingeschoten bij mijn teamgenoten en zij bij mij.
+<!-- * [Concept](https://github.com/deannabosschert/functional-programming-2021/wiki/Concept) -->
 * [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
@@ -18,9 +19,9 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Data-filtering](https://github.com/deannabosschert/functional-programming/wiki/Data-filtering)
 * [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-opschonen)
 
-### 🚗 🦠 RDW-data
+<!-- ### 🚗 🦠 RDW-data
 * [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-cleaning)
-
+ -->
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
