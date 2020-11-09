@@ -8,7 +8,7 @@ Lijstje van wat ik heb gedaan qua data cleaning.
   * [Slaapkamer](#slaapkamer)
   * [Schoenmaat](#schoenmaat)
   * ~[Politieke voorkeur](#politieke-voorkeur)~
-  * ~[CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)~
+  * ~[CMD-voorkeuren (2 kolommen)](#cmd-voorkeuren--2-kolommen)~
   * ~[Bijbaan‌](#bijbaan-)~
   * ~[Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)~
   * ~[Wat wil je later worden](#wat-wil-je-later-worden)~
