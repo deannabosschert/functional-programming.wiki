@@ -1,7 +1,6 @@
 # [Rubric Functional Programming](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
 ![screenshot of functional programming rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
 
-
 <details>
   <summary><strong>Table of Contents</strong></summary>
 
@@ -114,6 +113,9 @@ De functional patterns zijn gedocumenteerd hier in de wiki onder [data-opschonen
 # ✅ Quality
 Zoals je ziet heb ik heel veel tijd gestoken in het schrijven van de wiki-pagina's en het itereren, de enige issue is misschien de crossover van Nederlandse taal en Engelse taal maar ik ga ervanuit dat de meeste Nederlandse developers bilingual zijn :)
 
+Ik had het liefste nog een actor diagram getoond maar dat red ik niet qua tijd 💔
+
+
 ### 1-2
 - ✅ The project is handed in on time
 - ✅ The project is working
@@ -159,6 +161,39 @@ Het logboek heb ik expres wat informeler gehouden omdat dat mij iets beter repre
 - 〽️ 💪 What you did this course is amazing; Teachers and client are in awe of your progress
 
 ***
+
+# Opzet dubbele beoordeling
+Check livelink, compleetheid van readme
+--> livelink werkt, readme is compleet
+
+### APPLICATION FP
+* Student kan laten zien welke FP principes worden toegepast op code.
+--> in wiki
+* Map en filter worden gebruikt. Er zijn herbruikbare functies geschreven
+--> map en filter zijn beide gebruikt en functies worden herbruikt
+* Er wordt data asynchroon ingeladen (mag met promises)
+--> zowel met async await als met gewone promises
+* Er is een chain van functies die data opschoont in verschillende stappen
+--> yes
+* Complexiteit van opschonen en transformeren data beoordelen
+* Ophoging: FP principes goed toegepast, uitgebreid opschonen/transf data
+
+### UNDERSTANDING FP
+* Check functioneel patroon dat in de wiki gelinked/gepaste is. Snapt student hoe het beter zou kunnen? Kunnen keuzes verdedigd worden (dit is al ophoging)
+--> als het goed is heb ik hierboven en in de wiki en in codecomments erbij gezet wat allemaal gerefactored zou moeten worden
+* Idealiter is er én cleaning én transforming te zien en een uitleg van F
+
+### PROCESS
+* Wat heb je geleerd? Hoe meer nieuwe dingen hoe sterker
+--> beetje lastig als herkanser maar ik heb wel veel meer geleerd tov vorig jaar
+* Eigen uitleg van d3 en geleerde features, FP principles, documentatie van update (voor understanding) en experimenten)
+--> heb ik als het goed is behandeld in deze wiki onder de desbetreffende pagina's. De experimenten kun je misschien eerder in m'n logboek terugvinden, maar v1 en v2 alsnog apart gecovered
+
+### QUALITY
+* Denk terug aan readme netheid en uitgebreidheid, structuur van wiki, inhoud readme
+--> i tried
+* Code kwaliteit: naming conventions, comments, niveau van code, consistentie, structuur, separation of concerns
+--> het kan nog veel beter maar heb wel stappen gemaakt hierin
 
 
 ![groenebal](https://media.tenor.com/images/0654487856adee7ac9d5650ee9596f06/tenor.gif)
