@@ -56,7 +56,7 @@ _[zet hier je antwoord neer]_
   <summary><strong> See template (click to expand)</summary>
 
 # 📈 [Rubric](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
-![screenshot of rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/docs/assets/img/rubric.png)
+![screenshot of rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
 
 Please use the legenda below to assign the values to the criteria (example-filled already)
 
@@ -138,14 +138,14 @@ Please use the legenda below to assign the values to the criteria (example-fille
 
 #### 5-6  ✅
 - Code adheres to standards
-- Docs cover what the project is and does
+- _site cover what the project is and does
 
 #### 7-8 ❓✅
 - Code quality is good and enforced
-- Docs are useful and professional
+- _site are useful and professional
 
 #### 9-10 ❓
-- 📚 Code and docs both read like great books
+- 📚 Code and _site both read like great books
 
 ***
 
@@ -229,7 +229,7 @@ Ik heb alle code examples toegevoegd aan m'n wiki.
 ### Coding     
 #### 📁 Part of repo     
 clean-eyecolor.js     
-     
+
 #### 🖊️ Issue itself     
 Async/await     
 
@@ -243,13 +243,13 @@ Ik heb _await_ weggehaald.
 ### Coding     
 #### 📁 Part of repo     
 clean-eyecolor.js     
-     
+
 #### 🖊️ Issue itself     
 `functional-programming/src/lib/clean-eyecolor.js`
 `Line 18 in a9b74c4`
 
 ```js
-return eyeColors = questionnaire.map(person => ({ 
+return eyeColors = questionnaire.map(person => ({
 ```
 
 #### 📈Recommendation        
@@ -270,7 +270,7 @@ Ik heb het advies opgevolgd.
 ### Documentation     
 #### 📁 Part of repo     
 Wiki
-     
+
 #### 🖊️ Issue itself     
 No JSON formatting example
 
