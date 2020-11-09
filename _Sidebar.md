@@ -1,11 +1,11 @@
 ## [🏠  Home](https://github.com/deannabosschert/functional-programming/wiki)
 
 ## &#128203; Project
-* [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
+<!-- * [Concept](https://github.com/deannabosschert/functional-programming/wiki/Concept) -->
 * [Workflow](https://github.com/deannabosschert/functional-programming/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/functional-programming/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/functional-programming/wiki/Issues)
-* [Presentaties](https://github.com/deannabosschert/functional-programming/wiki/Presentaties)
+<!-- * [Presentaties](https://github.com/deannabosschert/functional-programming/wiki/Presentaties) -->
 
 
 ## &#128467; Logboek
@@ -17,8 +17,8 @@
 * [Data-filtering](https://github.com/deannabosschert/functional-programming/wiki/Data-filtering)
 * [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-opschonen)
 
-### 🚗 🦠 RDW-data
-* [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-cleaning)
+<!-- ### 🚗 🦠 RDW-data -->
+<!-- * [Data-cleaning](https://github.com/deannabosschert/functional-programming/wiki/Data-cleaning) -->
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-programming)
