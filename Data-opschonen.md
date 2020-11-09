@@ -7,15 +7,15 @@ Lijstje van wat ik heb gedaan qua data cleaning.
   * [HEX code van de ogen](#hex-code-van-de-ogen)
   * [Slaapkamer](#slaapkamer)
   * [Schoenmaat](#schoenmaat)
-  * ~ [Politieke voorkeur](#politieke-voorkeur)~
-  * ~ [CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)~
-  * ~ [Bijbaan‌](#bijbaan-)~
-  * ~ [Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)~
-  * ~ [Wat wil je later worden](#wat-wil-je-later-worden)~
-  * ~ [Geluksgetal](#geluksgetal)~
-  * ~ [Lievelingsmerk](#lievelingsmerk)~
+  * ~[Politieke voorkeur](#politieke-voorkeur)~
+  * ~[CMD-voorkeuren (2 kolommen](#cmd-voorkeuren--2-kolommen)~
+  * ~[Bijbaan‌](#bijbaan-)~
+  * ~[Waarom voor tech/visual gekozen](#waarom-voor-tech-visual-gekozen)~
+  * ~[Wat wil je later worden](#wat-wil-je-later-worden)~
+  * ~[Geluksgetal](#geluksgetal)~
+  * ~[Lievelingsmerk](#lievelingsmerk)~
   * [Lievelingskleur in HEX](#lievelingskleur-in-hex)
-  * ~ [Social Media](#social-media)~
+  * ~[Social Media](#social-media)~
 
 
 # Algemeen
