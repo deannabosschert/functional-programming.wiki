@@ -11,7 +11,7 @@ In deze wiki heb ik mijn werkwijze uitgeschreven en uitgelegd  Ook heb ik een aa
 
 ## &#128467; Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
-* [Week 1+2+3 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
+* [Week 1+2+3+4 procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Logboek)
 
 ## 🧹 Data cleaning
 ### 📋 Surveydata
